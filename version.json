@@ -1,12 +1,12 @@
 {
-  "version": "0.60",
-  "build": 7,
-  "title": "Tactile 0.60 全链路并发安全加固、菜单栏剪贴板历史与字符/轻点手势精调",
-  "releaseDate": "2026-11-26",
+  "version": "0.80",
+  "build": 10,
+  "title": "Tactile 0.80 多触控板物理尺寸自适应升级",
+  "releaseDate": "2026-12-06",
   "minOSVersion": "14.0",
   "notes": {
-    "zh": "Tactile 0.60 重点更新：\n• 核心引擎并发与稳定性深度加固：全面迁移至 macOS 14+ OSAllocatedUnfairLock，修复多点触控停启死锁、休眠唤醒时间戳回退、多触控板掌压串扰及跨线程数据竞争等 13 项核心缺陷\n• 菜单栏增强与剪贴板历史子菜单：新增菜单栏快捷功能开关、最近 12 条剪贴板历史（含图片缩略图与一键直接粘贴）以及同步快捷键的悬浮菜单 / 截屏入口\n• 字符绘制与单指驻留轻点人体工学调优：防止双指捏合误判与微漂移中断字符笔触，大幅提升弯指与触控板下沿拇指轻点的识别率\n• 120Hz 物理仿真测试体系：新增 82 项全链路手势仿真用例并全部通过\n• 包含 Apple Silicon (arm64)、Intel (x86_64) 原生独立版及 Universal 2 通用二进制，均通过 Developer ID 权威签名",
-    "en": "Tactile 0.60 Highlights:\n• Core engine concurrency & stability hardening: migrated locks to OSAllocatedUnfairLock for Swift 6 strict safety, fixing 13 core issues including stop deadlock, sleep/wake timestamp rollback, multi-trackpad palm isolation, and cross-thread data races\n• Menu bar & Clipboard History submenu: added quick enhancement toggles, 12-item Clipboard History with thumbnail previews and direct paste, plus shortcut-synced Floating Menu and Screenshot launchers\n• Character drawing & One-Fix Tap ergonomics: prevented premature stroke cancellation from pinch-zoom false positives and improved curved-finger & bottom-edge thumb tap sensitivity\n• 120Hz physics gesture simulation suite: 82/82 end-to-end tests passing across Trackpad, Character/Stroke, Magic Mouse, and Robustness\n• Signed with Developer ID as Universal 2, Apple Silicon, and Intel standalone packages"
+    "zh": "Tactile 0.80 重点更新：\n• 触控板物理尺寸自适应：通过 MultitouchSupport / IOKit 动态读取每块触控板的真实传感器宽高（毫米），所有手势几何（轻扫、捏合、双指绘字、边缘防误触、手型校准）按实际物理尺寸换算，完美兼容 MacBook 各尺寸、Magic Trackpad 1/2/3 及多触控板并发\n• 调试界面同步显示当前触控板尺寸（如内置 157.8 × 97.8 mm），多指间距与滑动灵敏度均按真实物理毫米展示\n• 全量 101 项 120Hz 物理仿真测试与 100 项 Xcode 单元测试全部通过\n• 包含 Apple Silicon (arm64)、Intel (x86_64) 原生独立版及 Universal 2 通用二进制，均通过 Developer ID 权威签名",
+    "en": "Tactile 0.80 Highlights:\n• Per-device physical trackpad size adaptation: dynamically queries real sensor dimensions (mm) via MultitouchSupport/IOKit so all gesture geometry (swipes, pinch, two-finger character drawing, palm rejection, hand calibration) adapts across every MacBook size, Magic Trackpad 1/2/3, and multi-trackpad setups\n• Debug UI displays active trackpad physical dimensions and reports spacing and sensitivity in millimeters\n• Full 101/101 120Hz physics gesture simulation tests and 100/100 Xcode unit tests passing\n• Signed with Developer ID as Universal 2, Apple Silicon, and Intel standalone packages"
   },
   "downloads": {
     "gitee": {
