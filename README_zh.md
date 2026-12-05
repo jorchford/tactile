@@ -280,6 +280,19 @@ Tactile 提供国内高速镜像与全球多渠道下载，推荐前往 **[Gitee
 
 ---
 
+## 📋 更新日志 (Release Notes)
+
+<!-- RELEASE_NOTES_START -->
+### v0.80 (Build 10 · 2026-12-06)
+
+- 触控板物理尺寸自适应：通过 MultitouchSupport / IOKit 动态读取每块触控板的真实传感器宽高（毫米），所有手势几何（轻扫、捏合、双指绘字、边缘防误触、手型校准）按实际物理尺寸换算，完美兼容 MacBook 各尺寸、Magic Trackpad 1/2/3 及多触控板并发
+- 调试界面物理毫米同步：实时调试画布顶部展示当前触控板类型与物理尺寸（如 内置 157.8 × 97.8 mm），多指间距与滑动灵敏度均按真实物理毫米展示
+- 全量测试验证：101 项 120Hz 物理仿真测试与 100 项 Xcode 单元测试在 Swift 6 严格并发下全部通过
+- 权威签名分发：包含 Apple Silicon (arm64)、Intel (x86_64) 原生独立版及 Universal 2 通用二进制，均通过 Developer ID 签名
+<!-- RELEASE_NOTES_END -->
+
+---
+
 ## 🤝 致敬与致谢 (Acknowledgments & Tribute)
 
 Tactile (妙触) 的诞生与手势交互灵感深受 macOS 平台上经典的传奇多点触控神器 **[Jitouch](https://www.jitouch.com/)** 的深刻启发。

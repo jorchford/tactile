@@ -260,6 +260,19 @@ Precompiled and verified binaries are available across multiple channels includi
 
 ---
 
+## 📋 Release Notes
+
+<!-- RELEASE_NOTES_START -->
+### v0.80 (Build 10 · 2026-12-06)
+
+- Per-Device Physical Trackpad Size Adaptation: dynamically queries real sensor dimensions (mm) via MultitouchSupport / IOKit so all gesture geometry (swipes, pinch, two-finger character drawing, palm rejection, and hand calibration) adapts seamlessly across every MacBook size, Magic Trackpad 1/2/3, and concurrent multi-trackpad setups
+- Millimeter-Accurate Diagnostics UI: live debug canvas displays active trackpad type and physical dimensions (e.g., Built-in 157.8 × 97.8 mm), with finger spacing and slide sensitivity reported in millimeters
+- Full Test Coverage: all 101 120Hz physics gesture simulation tests and 100 Xcode unit tests pass with zero warnings under Swift 6 strict concurrency
+- Signed Distribution: Universal 2, Apple Silicon (arm64), and Intel (x86_64) standalone packages signed with Developer ID
+<!-- RELEASE_NOTES_END -->
+
+---
+
 ## 🤝 Acknowledgments & Tribute
 
 Tactile was deeply inspired by **[Jitouch](https://www.jitouch.com/)**, the legendary and pioneering multitouch gesture utility for macOS that defined intuitive trackpad interactions for generations of Mac power users.
