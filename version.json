@@ -1,12 +1,12 @@
 {
-  "version": "0.80",
-  "build": 10,
-  "title": "Tactile 0.80 多触控板物理尺寸自适应升级",
-  "releaseDate": "2026-12-06",
+  "version": "0.91",
+  "build": 12,
+  "title": "Tactile 0.91 打开应用动作、分类搜索动作面板与 macOS 27 稳定性优化",
+  "releaseDate": "2026-12-10",
   "minOSVersion": "14.0",
   "notes": {
-    "zh": "Tactile 0.80 重点更新：\n• 触控板物理尺寸自适应：通过 MultitouchSupport / IOKit 动态读取每块触控板的真实传感器宽高（毫米），所有手势几何（轻扫、捏合、双指绘字、边缘防误触、手型校准）按实际物理尺寸换算，完美兼容 MacBook 各尺寸、Magic Trackpad 1/2/3 及多触控板并发\n• 调试界面物理毫米同步：实时调试画布顶部展示当前触控板类型与物理尺寸（如 内置 157.8 × 97.8 mm），多指间距与滑动灵敏度均按真实物理毫米展示\n• 全量测试验证：101 项 120Hz 物理仿真测试与 100 项 Xcode 单元测试在 Swift 6 严格并发下全部通过\n• 权威签名分发：包含 Apple Silicon (arm64)、Intel (x86_64) 原生独立版及 Universal 2 通用二进制，均通过 Developer ID 签名",
-    "en": "Tactile 0.80 Highlights:\n• Per-Device Physical Trackpad Size Adaptation: dynamically queries real sensor dimensions (mm) via MultitouchSupport / IOKit so all gesture geometry (swipes, pinch, two-finger character drawing, palm rejection, and hand calibration) adapts seamlessly across every MacBook size, Magic Trackpad 1/2/3, and concurrent multi-trackpad setups\n• Millimeter-Accurate Diagnostics UI: live debug canvas displays active trackpad type and physical dimensions (e.g., Built-in 157.8 × 97.8 mm), with finger spacing and slide sensitivity reported in millimeters\n• Full Test Coverage: all 101 120Hz physics gesture simulation tests and 100 Xcode unit tests pass with zero warnings under Swift 6 strict concurrency\n• Signed Distribution: Universal 2, Apple Silicon (arm64), and Intel (x86_64) standalone packages signed with Developer ID"
+    "zh": "Tactile 0.91 重点更新：\n• 新增「打开指定应用」动作：支持为任意触控板、字符或鼠标手势绑定指定 macOS 应用，提供已安装应用即时搜索选择与访达浏览，按路径与 Bundle ID 双重解析并自动唤起前置窗口\n• 全新双栏分类与即时搜索动作选择器：弹出面板支持常用推荐、8 大动作分类侧边栏、中英文与快捷键组合（如 cmd+t / ⌘T）模糊搜索及回车直选，大幅提升手势配置效率\n• 分应用手势配置横幅增强：触控板、字符与鼠标设置页统一展示当前目标应用横幅、应用专属覆盖标记与一键恢复全局继承按钮\n• macOS 14–27 弹窗渲染与系统图标全面净化：以无 CGS 缠结的锚点悬浮面板替代系统动画 Popover，彻底消除 macOS 26/27 CA commit 事务告警；修复全工程缺失及高版本独占 SF Symbol，112 项 Xcode 单元测试零警告全部通过",
+    "en": "Tactile 0.91 Highlights:\n• New Open Application Action: bind any trackpad, character, or mouse gesture to launch or bring forward a specific macOS app via an instant-search installed app picker or Finder browse, with dual path & Bundle ID resolution\n• Redesigned Two-Pane Categorized & Searchable Action Picker: instant fuzzy search across English/Chinese names and shortcut badges (e.g. cmd+t / ⌘T), Popular quick picks, 8 category tabs, and Enter-to-select\n• Enhanced Per-App Profile Banner: unified target app selector banner with explicit per-app override badges and one-click reset-to-global across Trackpad, Character, and Magic Mouse tabs\n• macOS 14–27 Popover & SF Symbol Hardening: replaced animated NSPopover presentation with a conflict-free anchored floating NSPanel to eliminate macOS 26/27 CA commit / CGS entanglement warnings, fixed missing and post-macOS-14 SF Symbols, and verified all 112 Xcode unit tests pass with zero warnings"
   },
   "downloads": {
     "gitee": {
