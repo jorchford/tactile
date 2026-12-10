@@ -269,7 +269,6 @@ Precompiled and verified binaries are available across multiple channels includi
 - Redesigned Two-Pane Categorized & Searchable Action Picker: instant fuzzy search across English/Chinese names and shortcut badges (e.g. cmd+t / ⌘T), Popular quick picks, 8 category tabs, and Enter-to-select
 - Enhanced Per-App Profile Banner: unified target app selector banner with explicit per-app override badges and one-click reset-to-global across Trackpad, Character, and Magic Mouse tabs
 - macOS 14–27 Popover & SF Symbol Hardening: replaced animated NSPopover presentation with a conflict-free anchored floating NSPanel to eliminate macOS 26/27 CA commit / CGS entanglement warnings, fixed missing and post-macOS-14 SF Symbols, and verified all 112 Xcode unit tests pass with zero warnings
-
 ### v0.80 (Build 10 · 2026-12-06)
 
 - Per-Device Physical Trackpad Size Adaptation: dynamically queries real sensor dimensions (mm) via MultitouchSupport / IOKit so all gesture geometry (swipes, pinch, two-finger character drawing, palm rejection, and hand calibration) adapts seamlessly across every MacBook size, Magic Trackpad 1/2/3, and concurrent multi-trackpad setups
