@@ -263,6 +263,13 @@ Precompiled and verified binaries are available across multiple channels includi
 ## 📋 Release Notes
 
 <!-- RELEASE_NOTES_START -->
+### v0.93 (Build 14 · 2026-12-12)
+
+- Full 8-Language Localization Expansion: added complete native translations for Japanese (日本語), Korean (한국어), Traditional Chinese (繁體中文), German (Deutsch), French (Français), and Spanish (Español) alongside Simplified Chinese and English across all 1,265 UI, gesture, menu bar, and HUD strings
+- On-Demand Low-Memory Locale Architecture: packaged additional locales as external JSON resources loaded strictly on demand and evicted during background idle sweeps so memory stays minimal even with 8 supported languages
+- System Permission Strings & End-to-End Localization: added localized macOS Input Monitoring and Screen Recording usage descriptions (InfoPlist.strings) for every supported locale and eliminated hardcoded binary language checks across Menu Bar submenus, HUD toasts, character hints, and built-in scene presets
+- Smart System Locale Matching & Apple Notarization: improved Follow System resolution across macOS preferred languages; all Apple Silicon, Intel, and Universal 2 builds are Developer ID signed, Apple-notarized, and stapled
+
 ### v0.92 (Build 13 · 2026-12-12)
 
 - One-Click Stale TCC Permission Self-Healing: added Reset Auth actions across Accessibility, Input Monitoring, and Screen Recording cards to cleanly purge stale macOS TCC code-signature entries after updates and auto-undock the Settings window once granted
