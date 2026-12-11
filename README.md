@@ -263,6 +263,13 @@ Precompiled and verified binaries are available across multiple channels includi
 ## 📋 Release Notes
 
 <!-- RELEASE_NOTES_START -->
+### v0.92 (Build 13 · 2026-12-12)
+
+- One-Click Stale TCC Permission Self-Healing: added Reset Auth actions across Accessibility, Input Monitoring, and Screen Recording cards to cleanly purge stale macOS TCC code-signature entries after updates and auto-undock the Settings window once granted
+- Zero-Prompt HID Hotplug & External Mouse Isolation: refactored IOHIDManager device enumeration and hotplug monitoring without opening built-in keyboard/trackpad HID streams, eliminating spurious TCC deny logs when Input Monitoring is optional
+- Seamless macOS 'Quit & Reopen' & System Shutdown Cooperation: inspects incoming AppleEvent sender PIDs and system shutdown reasons so System Settings relaunches, OS restarts, and updaters terminate cleanly while in-app Cmd+Q and Dock Quit stay resident in background
+- Conflict-Free Permission Docking & Official Developer ID Notarization: deferred permission dock/undock animations to the next RunLoop turn to eliminate nested CA commit warnings without stealing focus from Touch ID prompts; all Apple Silicon, Intel, and Universal 2 packages are Developer ID signed, Apple-notarized, and stapled
+
 ### v0.91 (Build 12 · 2026-12-10)
 
 - New Open Application Action: bind any trackpad, character, or mouse gesture to launch or bring forward a specific macOS app via an instant-search installed app picker or Finder browse, with dual path & Bundle ID resolution

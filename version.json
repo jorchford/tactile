@@ -1,12 +1,12 @@
 {
-  "version": "0.91",
-  "build": 12,
-  "title": "Tactile 0.91 打开应用动作、分类搜索动作面板与 macOS 27 稳定性优化",
-  "releaseDate": "2026-12-10",
+  "version": "0.92",
+  "build": 13,
+  "title": "Tactile 0.92 权限签名自愈、无感外设热插拔与 Developer ID 公证升级",
+  "releaseDate": "2026-12-12",
   "minOSVersion": "14.0",
   "notes": {
-    "zh": "Tactile 0.91 重点更新：\n• 新增「打开指定应用」动作：支持为任意触控板、字符或鼠标手势绑定指定 macOS 应用，提供已安装应用即时搜索选择与访达浏览，按路径与 Bundle ID 双重解析并自动唤起前置窗口\n• 全新双栏分类与即时搜索动作选择器：弹出面板支持常用推荐、8 大动作分类侧边栏、中英文与快捷键组合（如 cmd+t / ⌘T）模糊搜索及回车直选，大幅提升手势配置效率\n• 分应用手势配置横幅增强：触控板、字符与鼠标设置页统一展示当前目标应用横幅、应用专属覆盖标记与一键恢复全局继承按钮\n• macOS 14–27 弹窗渲染与系统图标全面净化：以无 CGS 缠结的锚点悬浮面板替代系统动画 Popover，彻底消除 macOS 26/27 CA commit 事务告警；修复全工程缺失及高版本独占 SF Symbol，112 项 Xcode 单元测试零警告全部通过",
-    "en": "Tactile 0.91 Highlights:\n• New Open Application Action: bind any trackpad, character, or mouse gesture to launch or bring forward a specific macOS app via an instant-search installed app picker or Finder browse, with dual path & Bundle ID resolution\n• Redesigned Two-Pane Categorized & Searchable Action Picker: instant fuzzy search across English/Chinese names and shortcut badges (e.g. cmd+t / ⌘T), Popular quick picks, 8 category tabs, and Enter-to-select\n• Enhanced Per-App Profile Banner: unified target app selector banner with explicit per-app override badges and one-click reset-to-global across Trackpad, Character, and Magic Mouse tabs\n• macOS 14–27 Popover & SF Symbol Hardening: replaced animated NSPopover presentation with a conflict-free anchored floating NSPanel to eliminate macOS 26/27 CA commit / CGS entanglement warnings, fixed missing and post-macOS-14 SF Symbols, and verified all 112 Xcode unit tests pass with zero warnings"
+    "zh": "Tactile 0.92 重点更新：\n• 新增一键「重置授权」权限自愈能力：针对版本升级或开发版/正式版切换引发的 macOS TCC 旧签名缓存冲突（系统设置已勾选仍提示未授权），在辅助功能、输入监控与屏幕录制卡片提供一键清理重置与重新授权引导，完成后设置窗口自动丝滑归位\n• 无感 HID 外设热插拔与外置鼠标定向隔离：重构 IOHIDManager 枚举与插拔监听机制，无需全局打开内置键盘/触控板 HID 端点即可完成设备识别，彻底消除未开启输入监控时的 TCC deny 日志报错；混合鼠标归因仅定向打开外置标准鼠标\n• 完美协同系统设置「退出并重新打开」与系统关机重启：精准识别 AppleEvent 外部系统授权重开、自动更新器与系统注销/重启指令并平滑退出，同时完整保留应用内 ⌘Q 与程序坞退出的后台常驻守护\n• 权限引导侧边停靠零焦点抢占与 Developer ID 官方公证：将权限停靠/恢复动画移入下一主线程 RunLoop 周期，消除嵌套 CA 事务告警且绝不遮挡系统 Touch ID 鉴权弹窗；全系 Apple Silicon、Intel 与 Universal 2 安装包均采用 Developer ID 权威签名并通过 Apple 云端公证钉合",
+    "en": "Tactile 0.92 Highlights:\n• One-Click Stale TCC Permission Self-Healing: added Reset Auth actions across Accessibility, Input Monitoring, and Screen Recording cards to cleanly purge stale macOS TCC code-signature entries after updates and auto-undock the Settings window once granted\n• Zero-Prompt HID Hotplug & External Mouse Isolation: refactored IOHIDManager device enumeration and hotplug monitoring without opening built-in keyboard/trackpad HID streams, eliminating spurious TCC deny logs when Input Monitoring is optional\n• Seamless macOS 'Quit & Reopen' & System Shutdown Cooperation: inspects incoming AppleEvent sender PIDs and system shutdown reasons so System Settings relaunches, OS restarts, and updaters terminate cleanly while in-app Cmd+Q and Dock Quit stay resident in background\n• Conflict-Free Permission Docking & Official Developer ID Notarization: deferred permission dock/undock animations to the next RunLoop turn to eliminate nested CA commit warnings without stealing focus from Touch ID prompts; all Apple Silicon, Intel, and Universal 2 packages are Developer ID signed, Apple-notarized, and stapled"
   },
   "downloads": {
     "gitee": {
