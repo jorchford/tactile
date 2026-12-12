@@ -6,7 +6,7 @@
 
 <p align="center">
   <strong>Mac 触控板与妙控鼠标手势增强神器 · 120Hz ProMotion 极轻量手势工具</strong><br>
-  <em>BetterTouchTool (BTT) 与 Jitouch 极速轻量现代替代品 · 字符手势绘制 · 单指驻留 · 妙控鼠标中键 · 内存常驻 &lt;15MB · 0% 闲置耗电</em>
+  <em>BetterTouchTool (BTT) 与 Jitouch 极速轻量现代替代品 · 字符手势绘制 · 单指驻留 · 妙控鼠标中键 · 内存常驻 &lt;50MB · 0% 闲置耗电</em>
 </p>
 
 <p align="center">
@@ -19,11 +19,18 @@
 </p>
 
 <p align="center">
-  <a href="README.md">English Documentation</a> | <strong>中文使用手册</strong>
+  <a href="README.md">English</a> |
+  <strong>简体中文</strong> |
+  <a href="README_zh-Hant.md">繁體中文</a> |
+  <a href="README_ja.md">日本語</a> |
+  <a href="README_ko.md">한국어</a> |
+  <a href="README_de.md">Deutsch</a> |
+  <a href="README_fr.md">Français</a> |
+  <a href="README_es.md">Español</a>
 </p>
 
 > 🪄 **彻底释放 MacBook 触控板 (Trackpad)、Magic Trackpad 与 Magic Mouse 妙控鼠标潜能。**  
-> 告别 BetterTouchTool 繁重的资源占用与发热卡顿，Tactile 采用现代纯 Swift 6 与底层驱动级 C 编写，常驻内存仅 **&lt; 15MB**，闲置 CPU **严格 0.0%**。拥有独创的 120Hz ProMotion 零堆分配触控引擎、双指字符轨迹识别（画 C 复制/画 V 粘贴/画 W 关标签页）、Jitouch 经典单指驻留滑动、Magic Mouse 物理中键点击与原生 AppKit 智能窗口吸附。兼容 macOS 14 Sonoma、macOS 15 Sequoia 及更高版本。
+> 告别 BetterTouchTool 繁重的资源占用与发热卡顿，Tactile 采用现代纯 Swift 6 与底层驱动级 C 编写，常驻内存仅 **&lt; 60MB**，闲置 CPU **严格 0.0%**。拥有独创的 120Hz ProMotion 零堆分配触控引擎、双指字符轨迹识别（画 C 复制/画 V 粘贴/画 W 关标签页）、Jitouch 经典单指驻留滑动、Magic Mouse 物理中键点击与原生 AppKit 智能窗口吸附。兼容 macOS 14 Sonoma、macOS 15 Sequoia 及更高版本。
 
 ---
 
@@ -64,7 +71,7 @@
 | **字符轨迹与字母绘制** | ✅ 实时流光识别 ($V, W, C, T$ 等) | ❌ 仅支持极其复杂的脚本映射 | ⚠️ Apple Silicon 上无法运行 | ❌ 不支持 |
 | **Jitouch 经典单指驻留** | ✅ 原生 Swift 6 驱动级重构 | ⚠️ 模拟繁琐且时延偏高 | ✅ 早期经典交互 | ❌ 不支持 |
 | **妙控鼠标中键轻点** | ✅ 独创双指轻点物理中键 | ⚠️ 后台守护进程常驻沉重 | ❌ 不支持 | ❌ 不支持 |
-| **日常内存常驻** | ⚡ **&lt; 15 MB** (零堆分配热路径) | ❌ 150 MB – 450 MB (占用高) | ⚠️ 偏好设置面板架构 (已死) | ⚡ 约 30 MB |
+| **日常内存常驻** | ⚡ **&lt; 60 MB** (零堆分配热路径) | ❌ 150 MB – 450 MB (占用高) | ⚠️ 偏好设置面板架构 (已死) | ⚡ 约 30 MB |
 | **闲置后台 CPU** | ⚡ **严格 0.0%** (屏幕休眠即停) | ❌ 1.5% – 5.0% 频繁唤醒发热 | ⚠️ 废弃旧架构 | ⚡ &lt; 0.5% |
 | **Apple Silicon 原生** | ✅ 纯原生 Universal 2 (M1-M4) | ✅ 原生支持 | ❌ 仅 Intel 遗留代码 | ✅ 原生支持 |
 | **macOS 14+ 现代系统适配** | ✅ Sonoma / Sequoia / Tahoe 深度适配 | ✅ 支持 | ❌ 系统安全机制拦截 | ✅ 支持 |
@@ -84,6 +91,7 @@
 - **👁 状态栏图标完全隐藏**：支持从菜单栏完全隐藏应用图标进入静默后台常驻，随时从访达或启动台再次点击图标唤出设置中心。
 - **🖱 妙控鼠标 Pro 全表面手势**：专为 Magic Mouse 打造的独立多点触控增强（标签切换、滑动关闭、三指调度、中键模拟），与触控板手势独立开关。
 - **🎛 场景模式 (Scene Mode)**：一键保存、备份与恢复整套手势绑定配置，内置日常、办公、开发、影音 4 大常用预设，菜单栏 1 秒即开即用。
+- **🌐 完整 8 国语言本地化支持**：原生界面、菜单栏、HUD 浮窗提示与系统权限文案全面支持 **简体中文、繁體中文、English、日本語、한국어、Deutsch、Français、Español**，按需加载极低内存开销。
 - **🪟 原生窗口快速平铺 (Window Tiling)**：直接利用系统 Accessibility API 实现最大化、左半屏、右半屏、居中还原，不依赖任何第三方窗口管理插件。
 
 ---
@@ -283,6 +291,13 @@ Tactile 提供国内高速镜像与全球多渠道下载，推荐前往 **[Gitee
 ## 📋 更新日志 (Release Notes)
 
 <!-- RELEASE_NOTES_START -->
+### v0.94 (Build 15 · 2026-12-12)
+
+- 新增「更多应用」独立侧边栏菜单：将精选独立应用生态从「关于」页面拆分为专属导航项（macOS 14+ SF Symbols 图标），同时在「关于」页官网区块保留快捷直达入口
+- 独立应用生态扩充至 13 款完整收录：新增 NovaCast（Xcode 无线远程调试）、云翼飞行 AeroLog、聚光谱台 StageScore、SkyFrame 天文摄影与星韵 Nova 音乐，重排三行防截断卡片布局并直连对应 NeedAI 专页
+- 全 13 款生态应用 8 语言全量本地化：为全部应用名称、一句话简介、平台与特色徽章补充简体中文、英文、繁体中文、日语、韩语、德语、法语、西班牙语译文，语言表全量键对齐至 1,305 项
+- 公开发布仓多语言文档与测试完善：同步新增繁/日/韩/德/法/西 6 国语言 README，全 8 语种统一完善 Jitouch 致谢说明，全系 Apple Silicon、Intel 与 Universal 2 安装包均已通过 Developer ID 签名与 Apple 公证
+
 ### v0.93 (Build 14 · 2026-12-12)
 
 - 新增八国语言完整本地化体验：在简体中文与英文基础上，全面新增日本語（日语）、한국어（韩语）、繁體中文（macOS 原生术语适配）、Deutsch（德语）、Français（法语）与 Español（西班牙语），全应用 1,265 项设置界面、手势提示与菜单文本完整覆盖
@@ -313,13 +328,15 @@ Tactile 提供国内高速镜像与全球多渠道下载，推荐前往 **[Gitee
 
 ---
 
-## 🤝 致敬与致谢 (Acknowledgments & Tribute)
+## 🙏 致敬与特别感谢 Jitouch 应用
 
-Tactile (妙触) 的诞生与手势交互灵感深受 macOS 平台上经典的传奇多点触控神器 **[Jitouch](https://www.jitouch.com/)** 的深刻启发。
+> 💖 **特别感谢经典应用 [Jitouch](https://www.jitouch.com/)！**  
+> Tactile (妙触) 的诞生、设计理念与交互灵感，源自并深受 macOS 平台上开拓性的传奇多点触控应用 **Jitouch** 的启发与滋养。正是 Jitouch 为无数 Mac 效率用户启蒙了极具直觉与优雅美感的触控板交互方式。
 
-在此向 Jitouch 原项目及其创作者表达最诚挚的感谢与崇高敬意：
+在此谨向 **Jitouch 应用** 及其原作者致以最诚挚的感谢与崇高敬意，感谢其开创了单指驻留轻点（One-Fix Tap）、单指驻留滑动（One-Fix Slide）及字符轨迹手势等经典交互体验：
 - 🌐 **官方网站**：[https://www.jitouch.com/](https://www.jitouch.com/)
-- 💻 **开源仓库**：[sukolsak/jitouch](https://github.com/sukolsak/jitouch)
+
+如果 Jitouch 也曾是你早年 Intel Mac 上不可或缺的装机必备工具，Tactile 怀着敬意与感谢，愿将这份经典的触控体验在 Apple Silicon 与现代 macOS 上延续下去。
 
 ### 现代化重构与技术声明
 伴随 macOS 系统架构从 Intel 到 Apple Silicon (M系列芯片) 的跃升，以及苹果在系统底层权限与安全架构方面的重大升级，经典 Jitouch 的系统偏好设置面板架构已无法直接在现代 macOS 上运行。为了让这套被全球 Mac 用户珍视的高效手势体系在现代硬件上重获新生：
@@ -347,7 +364,7 @@ Tactile (妙触) 的诞生与手势交互灵感深受 macOS 平台上经典的�
 ## 💡 常见问题与支持 (FAQ & Support)
 
 - **Q: 相比 BetterTouchTool (BTT)，Tactile 有何核心优势？**  
-  A: BetterTouchTool 功能繁重但常驻内存高达 200MB~500MB，容易导致发热与电量消耗。Tactile 专为触控板与妙控鼠标手势打造，内存常驻严格 **&lt; 15MB**，闲置 CPU **0.0%**，并提供独创的 120Hz ProMotion 零延迟算法、字符笔画识别与原生 AppKit 窗口吸附，是现代 Mac 上最轻快的 BTT 替代品。
+  A: BetterTouchTool 功能繁重但常驻内存高达 200MB~500MB，容易导致发热与电量消耗。Tactile 专为触控板与妙控鼠标手势打造，内存常驻严格 **&lt; 50MB**，闲置 CPU **0.0%**，并提供独创的 120Hz ProMotion 零延迟算法、字符笔画识别与原生 AppKit 窗口吸附，是现代 Mac 上最轻快的 BTT 替代品。
 - **Q: 支持哪些 Mac 触控板 (Trackpad) 与鼠标？**  
   A: 原生支持全系 **MacBook Air / MacBook Pro 内置触控板**、**Apple Magic Trackpad 2 & 3 (妙控板)**、**Magic Mouse 1 & 2 (妙控鼠标)** 全表面手势，以及传统电竞/办公鼠标。
 - **Q: Magic Mouse 妙控鼠标如何触发中键点击 (Middle Click)？**  

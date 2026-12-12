@@ -7,7 +7,7 @@
 <p align="center">
   <strong>The Ultimate Mac Trackpad & Magic Mouse Gesture Powerhouse for macOS</strong><br>
   <strong>专为 Mac 触控板与妙控鼠标打造的 120Hz 极轻量手势增强神器</strong><br>
-  <em>120Hz ProMotion Zero-Allocation Engine · Stroke & Character Drawing · Ultra-Low Memory (&lt;15MB) · BetterTouchTool & Jitouch Lightweight Alternative</em><br>
+  <em>120Hz ProMotion Zero-Allocation Engine · Stroke & Character Drawing · Ultra-Low Memory (&lt;50MB) · BetterTouchTool & Jitouch Lightweight Alternative</em><br>
   <em>BetterTouchTool (BTT) 与 Jitouch 极速轻量现代替代品 · 字符手势绘制 · 单指驻留 · 妙控鼠标中键 · 0% 闲置耗电</em>
 </p>
 
@@ -21,11 +21,18 @@
 </p>
 
 <p align="center">
-  <strong>English Documentation</strong> | <a href="README_zh.md">中文使用手册</a>
+  <strong>English</strong> |
+  <a href="README_zh.md">简体中文</a> |
+  <a href="README_zh-Hant.md">繁體中文</a> |
+  <a href="README_ja.md">日本語</a> |
+  <a href="README_ko.md">한국어</a> |
+  <a href="README_de.md">Deutsch</a> |
+  <a href="README_fr.md">Français</a> |
+  <a href="README_es.md">Español</a>
 </p>
 
 > ⚡ **Transform your MacBook Trackpad, Magic Trackpad, and Magic Mouse into a productivity powerhouse.**  
-> Tactile is an ultra-low-memory (&lt;15MB), zero-idle-CPU multitouch gesture engine for macOS Sonoma, Sequoia, and Tahoe. Built in clean Swift 6 and driver-level C, it is the modern, blazing-fast alternative to **BetterTouchTool (BTT)** and **Jitouch**, featuring 120Hz ProMotion responsiveness, character stroke drawing, Jitouch-style one-fix sliding, Magic Mouse physical middle click, and native window snapping.
+> Tactile is an ultra-low-memory (&lt;50MB), zero-idle-CPU multitouch gesture engine for macOS Sonoma, Sequoia, and Tahoe. Built in clean Swift 6 and driver-level C, it is the modern, blazing-fast alternative to **BetterTouchTool (BTT)** and **Jitouch**, featuring 120Hz ProMotion responsiveness, character stroke drawing, Jitouch-style one-fix sliding, Magic Mouse physical middle click, and native window snapping.
 
 ---
 
@@ -66,7 +73,7 @@
 | **Character & Letter Drawing** | ✅ Real-time ($V, W, C, T, etc.$) | ❌ Complex / Scripting only | ⚠️ Broken on Apple Silicon | ❌ Not Supported |
 | **Jitouch One-Fix Sliding** | ✅ Native Swift 6 + C | ⚠️ Difficult to emulate | ✅ Original pioneer | ❌ Not Supported |
 | **Magic Mouse Physical Middle Click** | ✅ Built-in Two-Finger Tap | ⚠️ Clunky / Heavy daemon | ❌ Not Supported | ❌ Not Supported |
-| **Active Memory Footprint** | ⚡ **&lt; 15 MB** | ❌ 150 MB – 450 MB | ⚠️ System Pref Pane (Dead) | ⚡ ~30 MB |
+| **Active Memory Footprint** | ⚡ **&lt; 60 MB** | ❌ 150 MB – 450 MB | ⚠️ System Pref Pane (Dead) | ⚡ ~30 MB |
 | **Idle CPU Utilization** | ⚡ **0.0%** (Hardware debounced) | ❌ 1.5% – 5.0% frequent wakeups | ⚠️ Deprecated daemon | ⚡ &lt; 0.5% |
 | **Apple Silicon (M1/M2/M3/M4)** | ✅ 100% Native Universal 2 | ✅ Supported | ❌ Intel 32/64-bit legacy only | ✅ Supported |
 | **macOS Sonoma, Sequoia, Tahoe** | ✅ macOS 14.0+ modern API | ✅ Supported | ❌ Incompatible | ✅ Supported |
@@ -85,6 +92,7 @@
 - **💨 Settings Window CPU Optimization**: Replaced polling timers with event-driven local monitors and Metal GPU `.drawingGroup()` hardware rendering. Purges all views and timers upon window close.
 - **👁 Menubar Stealth Mode**: Option to completely hide the status bar icon for an invisible background footprint; simply click the app in Finder or Launchpad to bring up Settings anytime.
 - **🖱 Magic Mouse Pro Suite**: Dedicated surface gesture engine for Magic Mouse 1 & 2 (tab switching, slide close, 3-finger Mission Control, middle-click simulation), fully independent from trackpad settings.
+- **🌐 Full 8-Language Localization**: Native UI, menu bar, HUD hints, and system permissions across **English**, **简体中文**, **繁體中文**, **日本語**, **한국어**, **Deutsch**, **Français**, and **Español**, loaded on demand with minimal memory overhead.
 - **🪟 Native Window Tiling**: Window maximize, restore, half-screen snapping, and centering via macOS Accessibility API without requiring heavy third-party daemons.
 
 ---
@@ -263,6 +271,13 @@ Precompiled and verified binaries are available across multiple channels includi
 ## 📋 Release Notes
 
 <!-- RELEASE_NOTES_START -->
+### v0.94 (Build 15 · 2026-12-12)
+
+- Dedicated More Apps Sidebar Tab: separated the Featured App Ecosystem out of About into its own sidebar tab with localized window titles and a quick shortcut button in About
+- Expanded 13-App JorchFord Ecosystem Catalog: added NovaCast, AeroLog, StageScore, SkyFrame, and Nova Music alongside existing macOS & iOS utilities, with non-truncating card layouts and direct NeedAI product page links
+- 8-Language Localization for Every Ecosystem App: localized all app names, taglines, and badges across all 8 supported languages (1,305 keys in parity across every bundle)
+- 8-Language Public READMEs & Apple Notarization: added Traditional Chinese, Japanese, Korean, German, French, and Spanish READMEs with consistent Jitouch acknowledgments; all Apple Silicon, Intel, and Universal 2 packages are Developer ID signed, Apple-notarized, and stapled
+
 ### v0.93 (Build 14 · 2026-12-12)
 
 - Full 8-Language Localization Expansion: added complete native translations for Japanese (日本語), Korean (한국어), Traditional Chinese (繁體中文), German (Deutsch), French (Français), and Spanish (Español) alongside Simplified Chinese and English across all 1,265 UI, gesture, menu bar, and HUD strings
@@ -293,13 +308,15 @@ Precompiled and verified binaries are available across multiple channels includi
 
 ---
 
-## 🤝 Acknowledgments & Tribute
+## 🙏 Acknowledgments & Special Thanks to Jitouch
 
-Tactile was deeply inspired by **[Jitouch](https://www.jitouch.com/)**, the legendary and pioneering multitouch gesture utility for macOS that defined intuitive trackpad interactions for generations of Mac power users.
+> 💖 **Special Thanks to [Jitouch](https://www.jitouch.com/)!**  
+> Tactile exists today thanks to the inspiration and pioneering design of **Jitouch**, the legendary macOS multitouch utility that taught generations of Mac power users how effortless and natural trackpad gestures can feel.
 
-We would like to express our deepest gratitude and tribute to the original creators of Jitouch:
+We would like to express our deepest gratitude and tribute to the Jitouch app and its original creators for pioneering iconic interactions such as **One-Fix Tap**, **One-Fix Slide**, and intuitive **Character Stroke Drawing**:
 - 🌐 **Official Website**: [https://www.jitouch.com/](https://www.jitouch.com/)
-- 💻 **Open Source Repository**: [sukolsak/jitouch](https://github.com/sukolsak/jitouch)
+
+If you loved Jitouch on earlier Intel Macs, Tactile is built with gratitude to carry that spirit forward onto Apple Silicon and modern macOS.
 
 ### Modern Rewrite & Technical Statement
 As macOS transitioned from Intel to Apple Silicon (M-series chips) and modernized its system security and permission architectures, the original Jitouch preference pane became deprecated and incompatible with modern macOS releases. To preserve and elevate these beloved interaction concepts for modern Mac hardware:
@@ -322,7 +339,7 @@ As macOS transitioned from Intel to Apple Silicon (M-series chips) and modernize
 ## 💡 FAQ & Support
 
 - **Q: Why choose Tactile over BetterTouchTool (BTT)?**  
-  A: While BetterTouchTool is feature-rich, it consumes **150MB–450MB RAM** and often causes background battery drain and heat on laptops. Tactile is engineered specifically for multitouch gestures in modern Swift 6 + driver-level C. It runs with **< 15MB RAM**, **0.0% idle CPU**, and delivers instant 120Hz ProMotion responsiveness with zero heap allocations in the touch path.
+  A: While BetterTouchTool is feature-rich, it consumes **150MB–450MB RAM** and often causes background battery drain and heat on laptops. Tactile is engineered specifically for multitouch gestures in modern Swift 6 + driver-level C. It runs with **< 50MB RAM**, **0.0% idle CPU**, and delivers instant 120Hz ProMotion responsiveness with zero heap allocations in the touch path.
 
 - **Q: Which Mac Trackpads and Mice are supported?**  
   A: Tactile natively supports all **MacBook Pro / MacBook Air built-in Force Touch Trackpads**, **Apple Magic Trackpad 2 & 3**, **Apple Magic Mouse 1 & 2**, and standard USB/Bluetooth optical and gaming mice.

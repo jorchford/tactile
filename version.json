@@ -1,12 +1,12 @@
 {
-  "version": "0.93",
-  "build": 14,
-  "title": "Tactile 0.93 全面支持日、韩、繁、德、法、西八国语言本地化",
+  "version": "0.94",
+  "build": 15,
+  "title": "Tactile 0.94 新增「更多应用」独立菜单、生态应用全量收录与多语言文档完善",
   "releaseDate": "2026-12-12",
   "minOSVersion": "14.0",
   "notes": {
-    "zh": "Tactile 0.93 重点更新：\n• 新增八国语言完整本地化体验：在简体中文与英文基础上，全面新增日本語（日语）、한국어（韩语）、繁體中文（macOS 原生术语适配）、Deutsch（德语）、Français（法语）与 Español（西班牙语），全应用 1,265 项设置界面、手势提示与菜单文本完整覆盖\n• 按需单表轻量加载架构：非当前使用语种词库以独立 JSON 资源打包并仅在切换时按需读取，后台闲置时自动释放词表内存，在扩展至 8 种语言的同时维持超低常驻内存占用\n• 补全系统级权限与全链路多语言一致：为全系新增语种补充 macOS 输入监控与屏幕录制权限说明（InfoPlist.strings），并全面改造菜单栏快捷子菜单、HUD 实时浮窗提示、字符候选词与内建场景预设的多语言动态适配\n• 智能系统语言匹配与 Developer ID 官方公证：优化 Follow System 首选语言序列识别，精准自动匹配日/韩/繁中/德/法/西系统界面；全系 Apple Silicon、Intel 与 Universal 2 安装包均已通过 Apple 云端公证钉合",
-    "en": "Tactile 0.93 Highlights:\n• Full 8-Language Localization Expansion: added complete native translations for Japanese (日本語), Korean (한국어), Traditional Chinese (繁體中文), German (Deutsch), French (Français), and Spanish (Español) alongside Simplified Chinese and English across all 1,265 UI, gesture, menu bar, and HUD strings\n• On-Demand Low-Memory Locale Architecture: packaged additional locales as external JSON resources loaded strictly on demand and evicted during background idle sweeps so memory stays minimal even with 8 supported languages\n• System Permission Strings & End-to-End Localization: added localized macOS Input Monitoring and Screen Recording usage descriptions (InfoPlist.strings) for every supported locale and eliminated hardcoded binary language checks across Menu Bar submenus, HUD toasts, character hints, and built-in scene presets\n• Smart System Locale Matching & Apple Notarization: improved Follow System resolution across macOS preferred languages; all Apple Silicon, Intel, and Universal 2 builds are Developer ID signed, Apple-notarized, and stapled"
+    "zh": "Tactile 0.94 重点更新：\n• 新增「更多应用」独立侧边栏菜单：将精选独立应用生态从「关于」页面拆分为专属导航项（macOS 14+ SF Symbols 图标），同时在「关于」页官网区块保留快捷直达入口\n• 独立应用生态扩充至 13 款完整收录：新增 NovaCast（Xcode 无线远程调试）、云翼飞行 AeroLog、聚光谱台 StageScore、SkyFrame 天文摄影与星韵 Nova 音乐，重排三行防截断卡片布局并直连对应 NeedAI 专页\n• 全 13 款生态应用 8 语言全量本地化：为全部应用名称、一句话简介、平台与特色徽章补充简体中文、英文、繁体中文、日语、韩语、德语、法语、西班牙语译文，语言表全量键对齐至 1,305 项\n• 公开发布仓多语言文档与测试完善：同步新增繁/日/韩/德/法/西 6 国语言 README，全 8 语种统一完善 Jitouch 致谢说明，全系 Apple Silicon、Intel 与 Universal 2 安装包均已通过 Developer ID 签名与 Apple 公证",
+    "en": "Tactile 0.94 Highlights:\n• Dedicated More Apps Sidebar Tab: separated the Featured App Ecosystem out of About into its own sidebar tab with localized window titles and a quick shortcut button in About\n• Expanded 13-App JorchFord Ecosystem Catalog: added NovaCast, AeroLog, StageScore, SkyFrame, and Nova Music alongside existing macOS & iOS utilities, with non-truncating card layouts and direct NeedAI product page links\n• 8-Language Localization for Every Ecosystem App: localized all app names, taglines, and badges across all 8 supported languages (1,305 keys in parity across every bundle)\n• 8-Language Public READMEs & Apple Notarization: added Traditional Chinese, Japanese, Korean, German, French, and Spanish READMEs with consistent Jitouch acknowledgments; all Apple Silicon, Intel, and Universal 2 packages are Developer ID signed, Apple-notarized, and stapled"
   },
   "downloads": {
     "gitee": {
