@@ -1,12 +1,12 @@
 {
   "version": "0.94",
   "build": 15,
-  "title": "Tactile 0.94 新增「更多应用」独立菜单、生态应用全量收录与多语言文档完善",
-  "releaseDate": "2026-12-12",
+  "title": "Tactile 0.94 拖拽图标快捷授权、三指拖移标题栏防冲突与「更多应用」生态升级",
+  "releaseDate": "2026-12-13",
   "minOSVersion": "14.0",
   "notes": {
-    "zh": "Tactile 0.94 重点更新：\n• 新增「更多应用」独立侧边栏菜单：将精选独立应用生态从「关于」页面拆分为专属导航项（macOS 14+ SF Symbols 图标），同时在「关于」页官网区块保留快捷直达入口\n• 独立应用生态扩充至 13 款完整收录：新增 NovaCast（Xcode 无线远程调试）、云翼飞行 AeroLog、聚光谱台 StageScore、SkyFrame 天文摄影与星韵 Nova 音乐，重排三行防截断卡片布局并直连对应 NeedAI 专页\n• 全 13 款生态应用 8 语言全量本地化：为全部应用名称、一句话简介、平台与特色徽章补充简体中文、英文、繁体中文、日语、韩语、德语、法语、西班牙语译文，语言表全量键对齐至 1,305 项\n• 公开发布仓多语言文档与测试完善：同步新增繁/日/韩/德/法/西 6 国语言 README，全 8 语种统一完善 Jitouch 致谢说明，全系 Apple Silicon、Intel 与 Universal 2 安装包均已通过 Developer ID 签名与 Apple 公证",
-    "en": "Tactile 0.94 Highlights:\n• Dedicated More Apps Sidebar Tab: separated the Featured App Ecosystem out of About into its own sidebar tab with localized window titles and a quick shortcut button in About\n• Expanded 13-App JorchFord Ecosystem Catalog: added NovaCast, AeroLog, StageScore, SkyFrame, and Nova Music alongside existing macOS & iOS utilities, with non-truncating card layouts and direct NeedAI product page links\n• 8-Language Localization for Every Ecosystem App: localized all app names, taglines, and badges across all 8 supported languages (1,305 keys in parity across every bundle)\n• 8-Language Public READMEs & Apple Notarization: added Traditional Chinese, Japanese, Korean, German, French, and Spanish READMEs with consistent Jitouch acknowledgments; all Apple Silicon, Intel, and Universal 2 packages are Developer ID signed, Apple-notarized, and stapled"
+    "zh": "Tactile 0.94 重点更新：\n• 新增「快捷拖拽图标覆盖授权」：在通用权限中心可直接按住 Tactile 图标拖入系统设置（辅助功能 / 输入监控 / 屏幕录制）列表覆盖当前版本签名，配套「在访达中定位」与「重启刷新权限」按钮\n• 新增「三指拖移标题栏」开关与防冲突隔离：默认联动 macOS「辅助功能 → 指针控制 → 三指拖移」，开启后自动让位三指轻触、三指点击与三指轻扫，彻底消除三指拖移与三指点击冲突\n• 新增「更多应用」独立侧边栏菜单与 13 款生态应用全量 8 语言收录：新增 NovaCast、云翼飞行 AeroLog、聚光谱台 StageScore、SkyFrame 与星韵 Nova 音乐，全 8 语种语言包全量键对齐\n• 全量验证与权威签名：116 项 Xcode 单元测试（含全 8 语种与三指拖移防冲突仿真）零警告全部通过，Apple Silicon、Intel 与 Universal 2 安装包均通过 Developer ID 签名与 Apple 公证",
+    "en": "Tactile 0.94 Highlights:\n• Drag App Icon to Overwrite Authorization: drag the Tactile icon directly from the Permission Center into macOS System Settings (Accessibility, Input Monitoring, or Screen Recording) to bind the exact running bundle signature, with one-click Reveal in Finder and Relaunch to Apply\n• Three-Finger Title Bar Drag & Anti-Conflict Coordination: new Trackpad toggle synced with macOS Accessibility → Pointer Control → Three-Finger Drag that automatically yields conflicting 3-finger tap, click, and swipe gestures\n• Dedicated More Apps Sidebar Tab & 13-App Ecosystem in 8 Languages: added NovaCast, AeroLog, StageScore, SkyFrame, and Nova Music with full 8-language localization parity\n• Full Verification & Apple Notarization: all 116 Xcode unit tests pass with zero warnings; Apple Silicon, Intel, and Universal 2 packages are Developer ID signed, Apple-notarized, and stapled"
   },
   "downloads": {
     "gitee": {

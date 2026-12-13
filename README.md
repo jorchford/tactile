@@ -268,12 +268,12 @@ Precompiled and verified binaries are available across multiple channels includi
 ## 📋 Release Notes
 
 <!-- RELEASE_NOTES_START -->
-### v0.94 (Build 15 · 2026-12-12)
+### v0.94 (Build 15 · 2026-12-13)
 
-- Dedicated More Apps Sidebar Tab: separated the Featured App Ecosystem out of About into its own sidebar tab with localized window titles and a quick shortcut button in About
-- Expanded 13-App JorchFord Ecosystem Catalog: added NovaCast, AeroLog, StageScore, SkyFrame, and Nova Music alongside existing macOS & iOS utilities, with non-truncating card layouts and direct NeedAI product page links
-- 8-Language Localization for Every Ecosystem App: localized all app names, taglines, and badges across all 8 supported languages (1,305 keys in parity across every bundle)
-- 8-Language Public READMEs & Apple Notarization: added Traditional Chinese, Japanese, Korean, German, French, and Spanish READMEs with consistent Jitouch acknowledgments; all Apple Silicon, Intel, and Universal 2 packages are Developer ID signed, Apple-notarized, and stapled
+- Drag App Icon to Overwrite Authorization: drag the Tactile icon directly from the Permission Center into macOS System Settings (Accessibility, Input Monitoring, or Screen Recording) to bind the exact running bundle signature, with one-click Reveal in Finder and Relaunch to Apply
+- Three-Finger Title Bar Drag & Anti-Conflict Coordination: new Trackpad toggle synced with macOS Accessibility → Pointer Control → Three-Finger Drag that automatically yields conflicting 3-finger tap, click, and swipe gestures
+- Dedicated More Apps Sidebar Tab & 13-App Ecosystem in 8 Languages: added NovaCast, AeroLog, StageScore, SkyFrame, and Nova Music with full 8-language localization parity
+- Full Verification & Apple Notarization: all 116 Xcode unit tests pass with zero warnings; Apple Silicon, Intel, and Universal 2 packages are Developer ID signed, Apple-notarized, and stapled
 
 ### v0.93 (Build 14 · 2026-12-12)
 
