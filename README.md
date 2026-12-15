@@ -268,6 +268,13 @@ Precompiled and verified binaries are available across multiple channels includi
 ## 📋 Release Notes
 
 <!-- RELEASE_NOTES_START -->
+### v0.95 (Build 16 · 2026-12-15)
+
+- Reorganized Scene Modes: added All/Built-in/Custom filters, live search, binding stats chips, scene duplication, custom name/icon editing, and snapshot overwrite; localized the Minimalist preset across all 8 languages and differentiated Daily, Office (Finder), Developer (Xcode), and Media presets
+- Shortcut Recorder & Conflict Detection Overhaul: added visual keycap token badges, 1-click quick preset menu (Browser, Window, Editing, System, F1–F12), F13–F20 and Forward Delete support, interactive conflict popover with Clear action, and cross-gesture conflict detection
+- Interactive Beginner Onboarding Animations: refactored frame-by-frame Animatable gesture demos and launched a 2-stage onboarding wizard (6 animated core gesture lessons + live 120Hz trackpad feedback + 5-finger calibration with palm isolation guidance), accessible directly from General Settings
+- 8-Language Parity & Apple Notarization: 119 Xcode unit tests and 109 physics simulation tests pass with zero warnings; Universal 2, Apple Silicon, and Intel packages are Developer ID signed, Apple-notarized, and stapled
+
 ### v0.94 (Build 15 · 2026-12-13)
 
 - Drag App Icon to Overwrite Authorization: drag the Tactile icon directly from the Permission Center into macOS System Settings (Accessibility, Input Monitoring, or Screen Recording) to bind the exact running bundle signature, with one-click Reveal in Finder and Relaunch to Apply

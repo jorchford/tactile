@@ -1,12 +1,12 @@
 {
-  "version": "0.94",
-  "build": 15,
-  "title": "Tactile 0.94 拖拽图标快捷授权、三指拖移标题栏防冲突与「更多应用」生态升级",
-  "releaseDate": "2026-12-13",
+  "version": "0.95",
+  "build": 16,
+  "title": "Tactile 0.95 场景模式重整、快捷键冲突深度优化与新手操作动画引导",
+  "releaseDate": "2026-12-15",
   "minOSVersion": "14.0",
   "notes": {
-    "zh": "Tactile 0.94 重点更新：\n• 新增「快捷拖拽图标覆盖授权」：在通用权限中心可直接按住 Tactile 图标拖入系统设置（辅助功能 / 输入监控 / 屏幕录制）列表覆盖当前版本签名，配套「在访达中定位」与「重启刷新权限」按钮\n• 新增「三指拖移标题栏」开关与防冲突隔离：默认联动 macOS「辅助功能 → 指针控制 → 三指拖移」，开启后自动让位三指轻触、三指点击与三指轻扫，彻底消除三指拖移与三指点击冲突\n• 新增「更多应用」独立侧边栏菜单与 13 款生态应用全量 8 语言收录：新增 NovaCast、云翼飞行 AeroLog、聚光谱台 StageScore、SkyFrame 与星韵 Nova 音乐，全 8 语种语言包全量键对齐\n• 全量验证与权威签名：116 项 Xcode 单元测试（含全 8 语种与三指拖移防冲突仿真）零警告全部通过，Apple Silicon、Intel 与 Universal 2 安装包均通过 Developer ID 签名与 Apple 公证",
-    "en": "Tactile 0.94 Highlights:\n• Drag App Icon to Overwrite Authorization: drag the Tactile icon directly from the Permission Center into macOS System Settings (Accessibility, Input Monitoring, or Screen Recording) to bind the exact running bundle signature, with one-click Reveal in Finder and Relaunch to Apply\n• Three-Finger Title Bar Drag & Anti-Conflict Coordination: new Trackpad toggle synced with macOS Accessibility → Pointer Control → Three-Finger Drag that automatically yields conflicting 3-finger tap, click, and swipe gestures\n• Dedicated More Apps Sidebar Tab & 13-App Ecosystem in 8 Languages: added NovaCast, AeroLog, StageScore, SkyFrame, and Nova Music with full 8-language localization parity\n• Full Verification & Apple Notarization: all 116 Xcode unit tests pass with zero warnings; Apple Silicon, Intel, and Universal 2 packages are Developer ID signed, Apple-notarized, and stapled"
+    "zh": "Tactile 0.95 重点更新：\n• 场景模式全面升级：新增全部/内置/自定义分类筛选与实时搜索、统计徽标、副本复制、自定义重命名/图标编辑与当前配置覆盖快照；完善「极简配置」全 8 语种本地化，全面区分内置日常/办公（Finder 专属）/开发（Xcode 专属）/影音场景预设\n• 快捷键录制与冲突检测重构：升级为独立键帽徽标可视化渲染、新增 5 类常用与系统级快捷键一键预设菜单、扩展支持 F13–F20 与前向删除键；新增交互式冲突详情浮窗并支持检出应用内各手势之间的自定义快捷键冲突\n• 互动新手操作引导动画：重构 Animatable 逐帧手势演示舞台，推出双阶段新手向导（6 组核心手势动画分步教程 + 120Hz 实时触控试滑 + 5 指自然手型校准与掌心隔离引导），通用设置内提供直达入口卡片\n• 全 8 语种一致性与权威验证：补齐 8 语种新增界面与冲突文案并通过全量对齐测试，119 项 Xcode 单元测试与 109 项 120Hz 物理仿真用例零警告全部通过；Universal 2、Apple Silicon 与 Intel 独立包均通过 Developer ID 签名与 Apple 公证",
+    "en": "Tactile 0.95 Highlights:\n• Reorganized Scene Modes: added All/Built-in/Custom filters, live search, binding stats chips, scene duplication, custom name/icon editing, and snapshot overwrite; localized the Minimalist preset across all 8 languages and differentiated Daily, Office (Finder), Developer (Xcode), and Media presets\n• Shortcut Recorder & Conflict Detection Overhaul: added visual keycap token badges, 1-click quick preset menu (Browser, Window, Editing, System, F1–F12), F13–F20 and Forward Delete support, interactive conflict popover with Clear action, and cross-gesture conflict detection\n• Interactive Beginner Onboarding Animations: refactored frame-by-frame Animatable gesture demos and launched a 2-stage onboarding wizard (6 animated core gesture lessons + live 120Hz trackpad feedback + 5-finger calibration with palm isolation guidance), accessible directly from General Settings\n• 8-Language Parity & Apple Notarization: 119 Xcode unit tests and 109 physics simulation tests pass with zero warnings; Universal 2, Apple Silicon, and Intel packages are Developer ID signed, Apple-notarized, and stapled"
   },
   "downloads": {
     "gitee": {
