@@ -268,6 +268,13 @@ Precompiled and verified binaries are available across multiple channels includi
 ## 📋 Release Notes
 
 <!-- RELEASE_NOTES_START -->
+### v0.96 (Build 17 · 2026-12-16)
+
+- New 6-Step Interactive Onboarding Wizard: opens with live System Permissions verification followed by 2. Device Selection → 3. Trackpad Gesture Animations → 4. Trackpad & Mouse Character Drawing → 5. 5-Finger Calibration → 6. Preset Scene Selection, defaulting to the zero-false-trigger 6-gesture Minimalist preset
+- Dedicated Visual Settings with Pinned Live Preview: real-time Dark/Light desktop preview; HUD Action Toast defaults to clean fully transparent styling with independent font & keycap sizing, border toggles, and decoupled background modes, custom colors, and opacity sliders for HUD vs Trackpad Canvas & Candidate Bubbles
+- Preferences & Pro Gating Polish: full-row hover highlight and enlarged animated popover for Character Gestures; 4 hardware telemetry cards elevated under Multitouch Engine in Debug & Calibration; permission banner shown only when unauthorized; full 120Hz + UI Pro gating for Magic Mouse; default-off diagnostics logging and reliable Mouse Enhancement persistence; refined sidebar naming (Mouse Boost, Debug & Calibration, NeedAI Apps)
+- 8-Language Parity & Apple Notarization: all 8 language packs synchronized; 120 Xcode unit tests and 109 120Hz gesture simulation tests pass with zero failures; Universal 2, Apple Silicon, and Intel builds are Developer ID signed, notarized, and stapled
+
 ### v0.95 (Build 16 · 2026-12-15)
 
 - Reorganized Scene Modes: added All/Built-in/Custom filters, live search, binding stats chips, scene duplication, custom name/icon editing, and snapshot overwrite; localized the Minimalist preset across all 8 languages and differentiated Daily, Office (Finder), Developer (Xcode), and Media presets
