@@ -268,12 +268,12 @@ Precompiled and verified binaries are available across multiple channels includi
 ## 📋 Release Notes
 
 <!-- RELEASE_NOTES_START -->
-### v0.96 (Build 17 · 2026-12-16)
+### v0.97 (Build 18 · 2026-12-17)
 
-- New 6-Step Interactive Onboarding Wizard: opens with live System Permissions verification followed by 2. Device Selection → 3. Trackpad Gesture Animations → 4. Trackpad & Mouse Character Drawing → 5. 5-Finger Calibration → 6. Preset Scene Selection, defaulting to the zero-false-trigger 6-gesture Minimalist preset
-- Dedicated Visual Settings with Pinned Live Preview: real-time Dark/Light desktop preview; HUD Action Toast defaults to clean fully transparent styling with independent font & keycap sizing, border toggles, and decoupled background modes, custom colors, and opacity sliders for HUD vs Trackpad Canvas & Candidate Bubbles
-- Preferences & Pro Gating Polish: full-row hover highlight and enlarged animated popover for Character Gestures; 4 hardware telemetry cards elevated under Multitouch Engine in Debug & Calibration; permission banner shown only when unauthorized; full 120Hz + UI Pro gating for Magic Mouse; default-off diagnostics logging and reliable Mouse Enhancement persistence; refined sidebar naming (Mouse Boost, Debug & Calibration, NeedAI Apps)
-- 8-Language Parity & Apple Notarization: all 8 language packs synchronized; 120 Xcode unit tests and 109 120Hz gesture simulation tests pass with zero failures; Universal 2, Apple Silicon, and Intel builds are Developer ID signed, notarized, and stapled
+- Major Sensitivity Boost for One-Fix Tap & Two-Fix Middle Double-Tap: widened curved-finger pad-roll tolerance to 7.8 mm, eliminated false pinch-zoom latching and silent 1.48 mm slide-stealing, added chord vector projection & retroactive 3->2 Tap #1 recovery for angled hands and rapid cursor-stop-to-tap sequences
+- Unified Plain ms / mm Parameters: synchronized sliders across Trackpad, Character Drawing, and Debug & Calibration tabs, fixed startup profile overwrite bug, removed redundant sliders, and added a clear 3-zone visual guide (< 38 mm Scroll | 38–66 mm Two-Finger Draw | > 66 mm Anti-Mistouch)
+- Two-Finger Scroll Isolation & Reliability: strengthened parallel-scroll cosine separation, sleep/wake self-healing, and zero-flood 120Hz hot-path guarantees
+- 8-Language Parity & Apple Notarization: updated all 8 language packs; 123 120Hz gesture simulation tests and full Xcode unit tests pass; Universal 2, Apple Silicon, and Intel packages are Developer ID signed, notarized, and stapled
 
 ### v0.95 (Build 16 · 2026-12-15)
 
