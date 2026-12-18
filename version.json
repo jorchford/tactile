@@ -1,12 +1,12 @@
 {
-  "version": "0.97",
-  "build": 18,
-  "title": "Tactile 0.97 固定指轻点/双击灵敏度全面优化、直观毫米/毫秒参数统一与双指滚动防劫持增强",
-  "releaseDate": "2026-12-17",
+  "version": "0.98",
+  "build": 19,
+  "title": "Pointer & Memory Fixes",
+  "releaseDate": "2026-12-19",
   "minOSVersion": "14.0",
   "notes": {
-    "zh": "Tactile 0.97 重点更新：\n• 固定单指单击 & 固定双指中指双击灵敏度大幅提升：放宽自然拱指轻点指腹滚动容差至 7.8 mm，消除斜向手姿下双指缩放误锁与 1.48 mm 滑动阈值静默吞击问题，新增锚点连线向量投影与 3->2 首击回溯补偿，斜放 35°~45° 手型及移光标即停连击均灵敏触发\n• 参数口径全面统一为直观毫秒 (ms) 与物理毫米 (mm)：打通「触控板」「字符绘制」「调试与校准」三处滑块双向实时同步并修复启动时默认档案覆盖问题；移除冗余无效滑块，新增「< 38 mm 滚动 | 38~66 mm 绘字 | > 66 mm 防误触」三段直观视觉提示\n• 双指滚动防劫持与稳定性加固：强化双指平行滚动余弦隔离、触控板与系统休眠唤醒自愈以及 120Hz 热路径零主线程阻塞保障\n• 全 8 语种参数文案对齐与验证：123 项 120Hz 物理手势仿真与全量 Xcode 单元测试全部通过；Universal 2、Apple Silicon 与 Intel 独立包均通过 Developer ID 签名与 Apple 云端公证",
-    "en": "Tactile 0.97 Highlights:\n• Major Sensitivity Boost for One-Fix Tap & Two-Fix Middle Double-Tap: widened curved-finger pad-roll tolerance to 7.8 mm, eliminated false pinch-zoom latching and silent 1.48 mm slide-stealing, added chord vector projection & retroactive 3->2 Tap #1 recovery for angled hands and rapid cursor-stop-to-tap sequences\n• Unified Plain ms / mm Parameters: synchronized sliders across Trackpad, Character Drawing, and Debug & Calibration tabs, fixed startup profile overwrite bug, removed redundant sliders, and added a clear 3-zone visual guide (< 38 mm Scroll | 38–66 mm Two-Finger Draw | > 66 mm Anti-Mistouch)\n• Two-Finger Scroll Isolation & Reliability: strengthened parallel-scroll cosine separation, sleep/wake self-healing, and zero-flood 120Hz hot-path guarantees\n• 8-Language Parity & Apple Notarization: updated all 8 language packs; 123 120Hz gesture simulation tests and full Xcode unit tests pass; Universal 2, Apple Silicon, and Intel packages are Developer ID signed, notarized, and stapled"
+    "zh": "Tactile 0.98 重点更新：\n• 修复「固定指 + 双指下滑」关闭标签页时鼠标指针被甩到屏幕底部的问题\n• 关闭设置窗口后彻底释放界面内存(0 泄漏),并可静默轻量重启,常驻内存约 21 MB(通用设置可关闭)\n• 修复后台启动时误弹出设置窗口的问题",
+    "en": "Tactile 0.98 Highlights:\n• Fixed pointer jumping to the screen bottom when closing tabs with anchor finger + two-finger swipe down\n• Closing Settings now fully frees UI memory (0 leaks), with optional silent lightweight relaunch (~21 MB resident; toggle in General)\n• Fixed Settings window wrongly opening on background launch"
   },
   "downloads": {
     "gitee": {

@@ -2,9 +2,9 @@
 
 欢迎访问 Tactile 官方预编译独立安装包分发目录。本项目针对不同架构提供经过严格构建与 Apple Developer ID 签名认证的独立应用压缩包（解压即用）。
 
-> 🚀 **当前最新正式版本**: **`v0.97`** (Build 18)  
-> 🏷️ **GitHub Release 页面**: [Tactile v0.97 Releases (海外)](https://github.com/jorchford/tactile/releases/tag/v0.97)  
-> 🇨🇳 **Gitee 码云发行标签页**: [Tactile v0.97 Gitee Tags (国内)](https://gitee.com/jorchford/tactile/tree/v0.97)  
+> 🚀 **当前最新正式版本**: **`v0.98`** (Build 19)  
+> 🏷️ **GitHub Release 页面**: [Tactile v0.98 Releases (海外)](https://github.com/jorchford/tactile/releases/tag/v0.98)  
+> 🇨🇳 **Gitee 码云发行标签页**: [Tactile v0.98 Gitee Tags (国内)](https://gitee.com/jorchford/tactile/tree/v0.98)  
 > 🍺 **Homebrew Cask 一键安装**: `brew install --cask jorchford/tactile/tactile`
 
 ---
@@ -22,17 +22,17 @@
 
 ---
 
-## 🏷️ v0.97 独立版本归档包 (Release v0.97 Archive)
+## 🏷️ v0.98 独立版本归档包 (Release v0.98 Archive)
 
 | 文件名 | 适用平台 | 版本号 | GitHub Release 下载 | Gitee 国内极速下载 |
 | :--- | :--- | :--- | :--- | :--- |
-| **`Tactile-Universal.zip`** | Universal 2 (Intel + Apple Silicon) | v0.97 (Build 18) | [GitHub 下载](https://github.com/jorchford/tactile/releases/download/v0.97/Tactile-Universal.zip) | [⚡ Gitee 下载](https://gitee.com/jorchford/tactile/raw/master/downloads/Tactile-Universal.zip) |
-| **`Tactile-AppleSilicon.zip`** | Apple Silicon (arm64) | v0.97 (Build 18) | [GitHub 下载](https://github.com/jorchford/tactile/releases/download/v0.97/Tactile-AppleSilicon.zip) | [⚡ Gitee 下载](https://gitee.com/jorchford/tactile/raw/master/downloads/Tactile-AppleSilicon.zip) |
-| **`Tactile-Intel.zip`** | Intel (x86_64) | v0.97 (Build 18) | [GitHub 下载](https://github.com/jorchford/tactile/releases/download/v0.97/Tactile-Intel.zip) | [⚡ Gitee 下载](https://gitee.com/jorchford/tactile/raw/master/downloads/Tactile-Intel.zip) |
+| **`Tactile-Universal.zip`** | Universal 2 (Intel + Apple Silicon) | v0.98 (Build 19) | [GitHub 下载](https://github.com/jorchford/tactile/releases/download/v0.98/Tactile-Universal.zip) | [⚡ Gitee 下载](https://gitee.com/jorchford/tactile/raw/master/downloads/Tactile-Universal.zip) |
+| **`Tactile-AppleSilicon.zip`** | Apple Silicon (arm64) | v0.98 (Build 19) | [GitHub 下载](https://github.com/jorchford/tactile/releases/download/v0.98/Tactile-AppleSilicon.zip) | [⚡ Gitee 下载](https://gitee.com/jorchford/tactile/raw/master/downloads/Tactile-AppleSilicon.zip) |
+| **`Tactile-Intel.zip`** | Intel (x86_64) | v0.98 (Build 19) | [GitHub 下载](https://github.com/jorchford/tactile/releases/download/v0.98/Tactile-Intel.zip) | [⚡ Gitee 下载](https://gitee.com/jorchford/tactile/raw/master/downloads/Tactile-Intel.zip) |
 
 ---
 
-## 🔒 校验哈希 (SHA-256 Checksums - v0.97)
+## 🔒 校验哈希 (SHA-256 Checksums - v0.98)
 
 如需对下载的文件进行完整性与防篡改验证，可在终端中执行 `shasum -a 256 <文件名>` 并核对以下哈希：
 

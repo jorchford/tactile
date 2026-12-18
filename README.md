@@ -268,12 +268,11 @@ Precompiled and verified binaries are available across multiple channels includi
 ## 📋 Release Notes
 
 <!-- RELEASE_NOTES_START -->
-### v0.97 (Build 18 · 2026-12-17)
+### v0.98 (Build 19 · 2026-12-19)
 
-- Major Sensitivity Boost for One-Fix Tap & Two-Fix Middle Double-Tap: widened curved-finger pad-roll tolerance to 7.8 mm, eliminated false pinch-zoom latching and silent 1.48 mm slide-stealing, added chord vector projection & retroactive 3->2 Tap #1 recovery for angled hands and rapid cursor-stop-to-tap sequences
-- Unified Plain ms / mm Parameters: synchronized sliders across Trackpad, Character Drawing, and Debug & Calibration tabs, fixed startup profile overwrite bug, removed redundant sliders, and added a clear 3-zone visual guide (< 38 mm Scroll | 38–66 mm Two-Finger Draw | > 66 mm Anti-Mistouch)
-- Two-Finger Scroll Isolation & Reliability: strengthened parallel-scroll cosine separation, sleep/wake self-healing, and zero-flood 120Hz hot-path guarantees
-- 8-Language Parity & Apple Notarization: updated all 8 language packs; 123 120Hz gesture simulation tests and full Xcode unit tests pass; Universal 2, Apple Silicon, and Intel packages are Developer ID signed, notarized, and stapled
+- Fixed pointer jumping to the screen bottom when closing tabs with anchor finger + two-finger swipe down
+- Closing Settings now fully frees UI memory (0 leaks), with optional silent lightweight relaunch (~21 MB resident; toggle in General)
+- Fixed Settings window wrongly opening on background launch
 
 ### v0.95 (Build 16 · 2026-12-15)
 
