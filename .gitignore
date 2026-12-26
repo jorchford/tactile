@@ -1,0 +1,10 @@
+.DS_Store
+*.tmp
+*.log
+
+.claude/
+.mcp.json
+.agents/
+
+AGENTS.md
+GEMINI.md

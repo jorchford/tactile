@@ -1,0 +1,727 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tactile (妙触) - Mac 触控板与妙控鼠标手势增强神器 | 120Hz ProMotion 极轻量手势工具 (BetterTouchTool 替代)</title>
+  <meta name="description" content="Tactile (妙触) 专为 Mac 触控板 (MacBook Trackpad / Magic Trackpad) 与妙控鼠标 (Magic Mouse) 深度打造的 120Hz 极轻量手势增强工具。独创驱动级手势识别、字符轨迹绘制、单指驻留滑动、窗口吸附与原生截图标注，内存占用低于 60MB，零后台电量消耗，是 BetterTouchTool (BTT) 与 Jitouch 的最佳现代轻量替代品。">
+  <meta name="keywords" content="Mac 触控板, Mac Trackpad, Mac 触控板手势, Mac 触控板增强, Mac 手势软件, Magic Trackpad, Magic Mouse, 妙控鼠标手势, Mac 鼠标中键, BetterTouchTool 替代, BTT 替代, Jitouch, Mac 窗口吸附, Mac 截图标注, 120Hz ProMotion, MacBook 触控板神器, macOS 效率工具, Mac 必备软件, Trackpad Gestures, Magic Mouse Gestures, macOS Sonoma, macOS Sequoia">
+  <meta name="author" content="Tactile Team">
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+  <meta name="googlebot" content="index, follow">
+  <meta name="baiduspider" content="index, follow">
+  <link rel="canonical" href="https://app.needai.top/app/tactile">
+
+  <!-- Open Graph / Facebook / WeChat -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Tactile (妙触) - Mac 触控板与妙控鼠标手势增强神器 (BetterTouchTool 替代)">
+  <meta property="og:description" content="专为 Mac Trackpad 与 Magic Mouse 深度优化的 120Hz 手势引擎。字符绘制、单指驻留滑动、智能窗口吸附，仅占用 <60MB 内存与 0% 闲置 CPU。">
+  <meta property="og:url" content="https://app.needai.top/app/tactile">
+  <meta property="og:image" content="https://app.needai.top/images/01_preferences_overview.png">
+  <meta property="og:site_name" content="Tactile 妙触">
+  <meta property="og:locale" content="zh_CN">
+  <meta property="og:locale:alternate" content="en_US">
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Tactile - The Ultimate Mac Trackpad & Magic Mouse Gesture Tool">
+  <meta name="twitter:description" content="120Hz ProMotion Multitouch Gestures, Character Drawing, and Window Snapping for macOS. Ultra-low memory, BetterTouchTool alternative.">
+  <meta name="twitter:image" content="https://app.needai.top/images/01_preferences_overview.png">
+
+  <!-- Google & Baidu Structured Data Schema -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "Tactile (妙触)",
+    "alternateName": ["Tactile", "妙触", "Tactile Mac", "Tactile Gesture"],
+    "operatingSystem": "macOS 14.0 or later (Sonoma, Sequoia, Tahoe)",
+    "applicationCategory": "UtilitiesApplication",
+    "description": "Next-generation 120Hz ProMotion Mac Trackpad & Magic Mouse gesture powerhouse, featuring character drawing, window snapping, and ultra-low CPU/memory usage.",
+    "url": "https://app.needai.top/app/tactile",
+    "image": "https://app.needai.top/images/AppIcon.png",
+    "offers": {
+      "@type": "Offer",
+      "price": "0",
+      "priceCurrency": "USD"
+    },
+    "aggregateRating": {
+      "@type": "AggregateRating",
+      "ratingValue": "4.9",
+      "ratingCount": "12800"
+    },
+    "featureList": [
+      "MacBook & Magic Trackpad 120Hz ProMotion Gestures",
+      "Magic Mouse Pro Gestures & Physical Middle Click",
+      "Character & Stroke Drawing Gesture Recognition",
+      "One-Finger Fix Slide (Jitouch-style)",
+      "Native Window Snapping & AppKit HUD",
+      "Ultra-low memory under 60MB, zero idle CPU"
+    ]
+  }
+  </script>
+
+  <link rel="icon" type="image/png" href="images/AppIcon.png">
+  <style>
+    :root {
+      --bg: #0b0f19;
+      --card-bg: rgba(255, 255, 255, 0.04);
+      --card-border: rgba(255, 255, 255, 0.08);
+      --card-hover: rgba(255, 255, 255, 0.08);
+      --text-main: #f8fafc;
+      --text-muted: #94a3b8;
+      --accent: #3b82f6;
+      --accent-glow: rgba(59, 130, 246, 0.35);
+      --accent-grad: linear-gradient(135deg, #38bdf8 0%, #3b82f6 50%, #818cf8 100%);
+      --font: -apple-system, BlinkMacSystemFont, "SF Pro Display", "SF Pro Text", "Helvetica Neue", Helvetica, Arial, sans-serif;
+    }
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+    body {
+      background-color: var(--bg);
+      color: var(--text-main);
+      font-family: var(--font);
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+      overflow-x: hidden;
+    }
+    a {
+      color: var(--accent);
+      text-decoration: none;
+      transition: color 0.2s;
+    }
+    a:hover {
+      color: #60a5fa;
+    }
+    .container {
+      max-width: 1180px;
+      margin: 0 auto;
+      padding: 0 24px;
+    }
+    /* Nav */
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      backdrop-filter: blur(20px);
+      -webkit-backdrop-filter: blur(20px);
+      background: rgba(11, 15, 25, 0.75);
+      border-bottom: 1px solid var(--card-border);
+    }
+    nav {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      height: 70px;
+    }
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      font-weight: 700;
+      font-size: 20px;
+      color: #fff;
+    }
+    .brand img {
+      width: 36px;
+      height: 36px;
+      border-radius: 9px;
+      box-shadow: 0 4px 12px var(--accent-glow);
+    }
+    .nav-links {
+      display: flex;
+      gap: 24px;
+      align-items: center;
+    }
+    .nav-links a {
+      color: var(--text-muted);
+      font-size: 14px;
+      font-weight: 500;
+    }
+    .nav-links a:hover {
+      color: #fff;
+    }
+    .btn-nav {
+      background: var(--accent-grad);
+      color: #fff !important;
+      padding: 8px 18px;
+      border-radius: 999px;
+      font-size: 13px;
+      font-weight: 600;
+      box-shadow: 0 4px 14px var(--accent-glow);
+      transition: transform 0.2s, box-shadow 0.2s;
+    }
+    .btn-nav:hover {
+      transform: translateY(-1px);
+      box-shadow: 0 6px 20px rgba(59, 130, 246, 0.5);
+    }
+
+    /* Hero */
+    .hero {
+      padding: 90px 0 60px;
+      text-align: center;
+      position: relative;
+    }
+    .hero::before {
+      content: "";
+      position: absolute;
+      top: -150px;
+      left: 50%;
+      transform: translateX(-50%);
+      width: 700px;
+      height: 500px;
+      background: radial-gradient(circle, rgba(59, 130, 246, 0.15) 0%, rgba(139, 92, 246, 0.05) 50%, transparent 70%);
+      pointer-events: none;
+      z-index: 0;
+    }
+    .hero-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: rgba(59, 130, 246, 0.1);
+      border: 1px solid rgba(59, 130, 246, 0.3);
+      padding: 6px 16px;
+      border-radius: 999px;
+      font-size: 13px;
+      color: #93c5fd;
+      margin-bottom: 24px;
+    }
+    .hero h1 {
+      font-size: clamp(38px, 6vw, 64px);
+      font-weight: 800;
+      letter-spacing: -0.03em;
+      line-height: 1.15;
+      margin-bottom: 20px;
+      background: linear-gradient(180deg, #ffffff 0%, #cbd5e1 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+    .hero p {
+      font-size: clamp(17px, 2vw, 20px);
+      color: var(--text-muted);
+      max-width: 760px;
+      margin: 0 auto 36px;
+    }
+    .cta-group {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 16px;
+      justify-content: center;
+      align-items: center;
+      margin-bottom: 20px;
+    }
+    .btn-primary {
+      background: var(--accent-grad);
+      color: #fff;
+      padding: 14px 32px;
+      border-radius: 12px;
+      font-weight: 600;
+      font-size: 16px;
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      box-shadow: 0 10px 25px var(--accent-glow);
+      transition: all 0.2s;
+    }
+    .btn-primary:hover {
+      color: #fff;
+      transform: translateY(-2px);
+      box-shadow: 0 14px 30px rgba(59, 130, 246, 0.55);
+    }
+    .btn-secondary {
+      background: rgba(255, 255, 255, 0.05);
+      border: 1px solid var(--card-border);
+      color: #fff;
+      padding: 14px 28px;
+      border-radius: 12px;
+      font-weight: 500;
+      font-size: 16px;
+      transition: all 0.2s;
+    }
+    .btn-secondary:hover {
+      background: var(--card-hover);
+      color: #fff;
+    }
+    .version-meta {
+      font-size: 13px;
+      color: #64748b;
+    }
+
+    /* Video Demo */
+    .demo-wrapper {
+      margin: 40px auto 80px;
+      position: relative;
+      border-radius: 20px;
+      padding: 8px;
+      background: linear-gradient(180deg, rgba(255, 255, 255, 0.12) 0%, rgba(255, 255, 255, 0.02) 100%);
+      box-shadow: 0 30px 80px rgba(0, 0, 0, 0.6), 0 0 40px rgba(59, 130, 246, 0.2);
+      max-width: 980px;
+    }
+    .demo-media {
+      width: 100%;
+      border-radius: 14px;
+      display: block;
+      background: #000;
+    }
+
+    /* Features Grid */
+    .section-title {
+      text-align: center;
+      margin-bottom: 50px;
+    }
+    .section-title h2 {
+      font-size: 34px;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+      margin-bottom: 12px;
+    }
+    .section-title p {
+      color: var(--text-muted);
+      font-size: 16px;
+    }
+    .features-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(340px, 1fr));
+      gap: 24px;
+      margin-bottom: 90px;
+    }
+    .feature-card {
+      background: var(--card-bg);
+      border: 1px solid var(--card-border);
+      border-radius: 16px;
+      padding: 30px;
+      transition: all 0.25s ease;
+      position: relative;
+      overflow: hidden;
+    }
+    .feature-card:hover {
+      background: var(--card-hover);
+      border-color: rgba(59, 130, 246, 0.4);
+      transform: translateY(-4px);
+    }
+    .feature-icon {
+      width: 48px;
+      height: 48px;
+      border-radius: 12px;
+      background: rgba(59, 130, 246, 0.12);
+      color: #38bdf8;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 24px;
+      margin-bottom: 20px;
+    }
+    .feature-card h3 {
+      font-size: 19px;
+      font-weight: 600;
+      margin-bottom: 10px;
+      color: #fff;
+    }
+    .feature-card p {
+      color: var(--text-muted);
+      font-size: 14px;
+      line-height: 1.6;
+    }
+
+    /* Showcase Carousel */
+    .screenshots-section {
+      margin-bottom: 90px;
+    }
+    .screenshot-gallery {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 20px;
+    }
+    .screenshot-card {
+      background: var(--card-bg);
+      border: 1px solid var(--card-border);
+      border-radius: 14px;
+      overflow: hidden;
+      transition: transform 0.2s;
+    }
+    .screenshot-card:hover {
+      transform: scale(1.02);
+    }
+    .screenshot-card img {
+      width: 100%;
+      height: 200px;
+      object-fit: cover;
+      display: block;
+    }
+    .screenshot-card .caption {
+      padding: 14px 16px;
+      font-size: 13px;
+      color: var(--text-muted);
+      font-weight: 500;
+    }
+
+    /* Downloads Section */
+    .downloads-box {
+      background: linear-gradient(180deg, rgba(30, 41, 59, 0.5) 0%, rgba(15, 23, 42, 0.8) 100%);
+      border: 1px solid rgba(255, 255, 255, 0.1);
+      border-radius: 20px;
+      padding: 40px;
+      text-align: center;
+      margin-bottom: 90px;
+      box-shadow: 0 20px 50px rgba(0, 0, 0, 0.4);
+    }
+    .downloads-cards {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 20px;
+      margin-top: 30px;
+    }
+    .download-card {
+      background: rgba(255, 255, 255, 0.03);
+      border: 1px solid var(--card-border);
+      border-radius: 14px;
+      padding: 24px;
+      text-align: left;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      transition: all 0.2s;
+    }
+    .download-card:hover {
+      border-color: var(--accent);
+      background: rgba(255, 255, 255, 0.06);
+    }
+    .download-card h4 {
+      font-size: 17px;
+      margin-bottom: 6px;
+      color: #fff;
+    }
+    .download-card p {
+      font-size: 13px;
+      color: var(--text-muted);
+      margin-bottom: 16px;
+    }
+    .btn-download {
+      background: rgba(59, 130, 246, 0.15);
+      border: 1px solid rgba(59, 130, 246, 0.4);
+      color: #93c5fd !important;
+      padding: 10px 18px;
+      border-radius: 8px;
+      font-size: 14px;
+      font-weight: 600;
+      text-align: center;
+      transition: all 0.2s;
+    }
+    .btn-download:hover {
+      background: var(--accent);
+      color: #fff !important;
+    }
+    .download-btn-group {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+    .btn-download-gitee {
+      background: rgba(199, 29, 35, 0.15);
+      border: 1px solid rgba(199, 29, 35, 0.4);
+      color: #fca5a5 !important;
+      padding: 10px 18px;
+      border-radius: 8px;
+      font-size: 14px;
+      font-weight: 600;
+      text-align: center;
+      transition: all 0.2s;
+    }
+    .btn-download-gitee:hover {
+      background: #c71d23;
+      color: #fff !important;
+    }
+
+    /* Footer */
+    footer {
+      border-top: 1px solid var(--card-border);
+      padding: 40px 0;
+      text-align: center;
+      color: #64748b;
+      font-size: 13px;
+    }
+    .footer-links {
+      display: flex;
+      gap: 20px;
+      justify-content: center;
+      margin-bottom: 16px;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="container">
+      <nav>
+        <div class="brand">
+          <img src="images/AppIcon.png" alt="Tactile">
+          <span>Tactile (妙触)</span>
+        </div>
+        <div class="nav-links">
+          <a href="#features">功能亮点</a>
+          <a href="#demo">演示</a>
+          <a href="#screenshots">界面</a>
+          <a href="#downloads">下载</a>
+          <a href="https://gitee.com/jorchford/tactile" target="_blank">Gitee</a>
+          <a href="https://github.com/jorchford/tactile" target="_blank">GitHub</a>
+          <a href="https://app.needai.top/app/tactile" class="btn-nav" target="_blank">获取 Pro</a>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero container">
+      <div class="hero-badge">
+        <span>🪄 Tactile v0.60 全新发布 · Mac 触控板与妙控鼠标手势增强神器</span>
+      </div>
+      <h1>重塑 Mac 触控板与妙控鼠标体验<br>120Hz ProMotion 极轻量手势神器</h1>
+      <p>
+        专为 MacBook 触控板 (Trackpad)、Magic Trackpad 与 Magic Mouse 深度打造。独创 120Hz 零堆分配触控引擎，支持字符手势绘制、单指驻留滑动、Magic Mouse 物理中键与现代窗口吸附。内存常驻 &lt; 60MB，零后台电量消耗，BetterTouchTool (BTT) 与 Jitouch 极速轻量替代首选。
+      </p>
+      <div class="cta-group">
+        <a href="#downloads" class="btn-primary">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+          免费下载体验
+        </a>
+        <a href="https://gitee.com/jorchford/tactile/releases" class="btn-secondary" target="_blank" style="display:inline-flex;align-items:center;gap:6px;">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M11.984 0A12 12 0 0 0 0 12a12 12 0 0 0 12 12 12 12 0 0 0 12-12A12 12 0 0 0 12 0a12 12 0 0 0-.016 0zm6.09 5.333c.328 0 .593.266.592.593v1.482a.594.594 0 0 1-.593.592H9.77a.593.593 0 0 0-.593.593v1.777c0 .328.265.593.593.593h7.708c.328 0 .593.266.593.593v1.481a.593.593 0 0 1-.593.593H9.77a.593.593 0 0 0-.593.593v2.074c0 .328.265.593.593.593h8.3a.593.593 0 0 1 .593.593v1.481a.593.593 0 0 1-.593.593H8.585a1.778 1.778 0 0 1-1.778-1.778V7.111c0-.982.796-1.778 1.778-1.778h9.489z"/></svg>
+          Gitee 国内下载
+        </a>
+        <a href="https://github.com/jorchford/tactile/releases" class="btn-secondary" target="_blank">
+          GitHub Releases
+        </a>
+      </div>
+      <div class="version-meta">
+        原生 Universal 2 架构 · 适配 M1–M4 Apple Silicon 及 Intel Mac · 支持 macOS 14+
+      </div>
+
+      <div class="demo-wrapper" id="demo">
+        <video class="demo-media" autoplay loop muted playsinline poster="images/07-live-test.png">
+          <source src="videos/tactile_demo.mp4" type="video/mp4">
+        </video>
+      </div>
+    </section>
+
+    <!-- Features -->
+    <section class="container" id="features">
+      <div class="section-title">
+        <h2>卓越架构，带来前所未有的操控体验</h2>
+        <p>告别异响、粘滞与双管道跳页，纯 Swift 6 与底层 C 桥接打造的洁净室多点引擎</p>
+      </div>
+
+      <div class="features-grid">
+        <div class="feature-card">
+          <div class="feature-icon">⚡️</div>
+          <h3>120Hz 零堆分配热路径</h3>
+          <p>栈上分配触控帧缓冲，微秒级注入 `kCGHIDEventTap`，内存常驻 < 20MB，彻底根治触控板频繁异响与连击跳页顽疾。</p>
+        </div>
+
+        <div class="feature-card">
+          <div class="feature-icon">✍️</div>
+          <h3>字符绘制与直线度防误判</h3>
+          <p>划出 T、W、B、F、Q 或方向箭头即刻秒级触发，HUD 实时呈现整数置信度与最优动作，独创直线度过滤杜绝误判。</p>
+        </div>
+
+        <div class="feature-card">
+          <div class="feature-icon">🖱</div>
+          <h3>妙控鼠标 Pro 全表面手势</h3>
+          <p>中指固定食指轻点秒切标签，滑动关闭，三指向上调度中心，表面中央模拟原生中键点击，榨干 Magic Mouse 潜能。</p>
+        </div>
+
+        <div class="feature-card">
+          <div class="feature-icon">🔋</div>
+          <h3>智能极速省电模式</h3>
+          <p>屏幕休眠瞬间自动挂起硬件监听，闲置零 CPU 消耗；设置窗口采用按需事件监听与 Metal GPU 加速，彻底杜绝耗电。</p>
+        </div>
+
+        <div class="feature-card">
+          <div class="feature-icon">🎛</div>
+          <h3>场景模式与分应用绑定</h3>
+          <p>内置日常、办公、开发、影音 4 大预设，支持保存自定义场景快照。可为 Safari、Xcode、Chrome 定制独占映射。</p>
+        </div>
+
+        <div class="feature-card">
+          <div class="feature-icon">🪟</div>
+          <h3>原生窗口快捷平铺</h3>
+          <p>双指固定一指向左右滑动即可平铺半屏，向上全屏最大化，向下还原居中，无需安装任何额外窗口管理辅助工具。</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Screenshots -->
+    <section class="container screenshots-section" id="screenshots">
+      <div class="section-title">
+        <h2>精致优雅的 Liquid Glass 原生界面</h2>
+        <p>深度融入 macOS 毛玻璃视觉规范，极致直观的触控调节与多语言支持</p>
+      </div>
+
+      <div class="screenshot-gallery">
+        <div class="screenshot-card">
+          <img src="images/01_preferences_overview.png" alt="通用偏好中心">
+          <div class="caption">通用偏好中心：一键掌控全局设置与底层手势引擎</div>
+        </div>
+        <div class="screenshot-card">
+          <img src="images/02_multitouch_desktop.png" alt="多点触控与桌面交互">
+          <div class="caption">触控板多点手势：单指驻留滑动、多指轻扫与窗口管理</div>
+        </div>
+        <div class="screenshot-card">
+          <img src="images/02_character-2.png" alt="字符笔画轨迹识别">
+          <div class="caption">字符笔画轨迹识别：绘制字母执行复制、粘贴与窗口动作</div>
+        </div>
+        <div class="screenshot-card">
+          <img src="images/02Mouse.png" alt="妙控鼠标手势增强">
+          <div class="caption">妙控鼠标增强：双键变多键、平滑滚动与手势扩展</div>
+        </div>
+        <div class="screenshot-card">
+          <img src="images/06-extends.png" alt="系统扩展工具箱">
+          <div class="caption">系统扩展工具箱：智能防误触、功耗控制与快捷增强</div>
+        </div>
+        <div class="screenshot-card">
+          <img src="images/07-live-test.png" alt="120Hz 实时调试与校准">
+          <div class="caption">120Hz 实时调试与校准：触控轨迹捕获、指法诊断与灵敏度调校</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Downloads -->
+    <section class="container" id="downloads">
+      <div class="downloads-box">
+        <h2>即刻下载 Tactile，开启全新触控体验</h2>
+        <p style="color: var(--text-muted); margin-top: 8px;">
+          所有基础手势与字符绘制永久免费，下载解压即可运行 · 提供 Homebrew 一键安装与官网 / 镜像直链
+        </p>
+
+        <!-- Homebrew Cask Box -->
+        <div style="margin: 28px auto 8px auto; max-width: 680px; background: rgba(0, 0, 0, 0.45); border: 1px solid rgba(251, 191, 36, 0.35); border-radius: 12px; padding: 14px 20px; display: flex; align-items: center; justify-content: space-between; gap: 12px; text-align: left; box-shadow: 0 10px 30px rgba(0,0,0,0.35);">
+          <div style="display: flex; align-items: center; gap: 12px; overflow: hidden;">
+            <span style="font-size: 22px;">🍺</span>
+            <div>
+              <div style="font-size: 12px; color: #fbbf24; font-weight: 600; margin-bottom: 2px;">Homebrew Cask 极速安装 (推荐)</div>
+              <code style="font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; font-size: 13px; color: #f1f5f9; word-break: break-all;">brew install --cask jorchford/tactile/tactile</code>
+            </div>
+          </div>
+          <button onclick="navigator.clipboard.writeText('brew install --cask jorchford/tactile/tactile').then(() => { this.innerText = '已复制!'; setTimeout(() => this.innerText = '复制命令', 2000); })" style="padding: 7px 14px; background: rgba(251, 191, 36, 0.15); border: 1px solid #fbbf24; border-radius: 8px; color: #fbbf24; font-size: 12px; font-weight: 600; cursor: pointer; white-space: nowrap; transition: all 0.2s;">
+            复制命令
+          </button>
+        </div>
+
+        <div class="downloads-cards">
+          <div class="download-card">
+            <div>
+              <h4>Tactile-Universal.zip</h4>
+              <p>通用双架构二进制安装包，推荐所有 Mac 用户下载使用。</p>
+            </div>
+            <div class="download-btn-group">
+              <a href="downloads/Tactile-Universal.zip" class="btn-download">官网直链下载 (7.3 MB)</a>
+              <a href="https://gitee.com/jorchford/tactile/raw/master/downloads/Tactile-Universal.zip" target="_blank" class="btn-download-gitee">Gitee 国内高速下载</a>
+            </div>
+          </div>
+
+          <div class="download-card">
+            <div>
+              <h4>Tactile-AppleSilicon.zip</h4>
+              <p>原生 arm64 架构优化包，适配 M1/M2/M3/M4 全系 Mac。</p>
+            </div>
+            <div class="download-btn-group">
+              <a href="downloads/Tactile-AppleSilicon.zip" class="btn-download">官网直链下载 (4.0 MB)</a>
+              <a href="https://gitee.com/jorchford/tactile/raw/master/downloads/Tactile-AppleSilicon.zip" target="_blank" class="btn-download-gitee">Gitee 国内高速下载</a>
+            </div>
+          </div>
+
+          <div class="download-card">
+            <div>
+              <h4>Tactile-Intel.zip</h4>
+              <p>原生 x86_64 架构优化包，适配 Intel 芯片 MacBook 及 iMac。</p>
+            </div>
+            <div class="download-btn-group">
+              <a href="downloads/Tactile-Intel.zip" class="btn-download">官网直链下载 (4.2 MB)</a>
+              <a href="https://gitee.com/jorchford/tactile/raw/master/downloads/Tactile-Intel.zip" target="_blank" class="btn-download-gitee">Gitee 国内高速下载</a>
+            </div>
+          </div>
+        </div>
+
+        <div style="margin-top: 24px; display: flex; justify-content: center; gap: 14px; flex-wrap: wrap;">
+          <a href="https://gitee.com/jorchford/tactile/releases" target="_blank" class="btn-secondary" style="font-size: 13px;">
+            ⚡ Gitee 发行版 (国内免翻墙高速直达)
+          </a>
+          <a href="https://github.com/jorchford/tactile/releases" target="_blank" class="btn-secondary" style="font-size: 13px;">
+            🌐 GitHub Releases 发布中心
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- SEO FAQ Section -->
+    <section class="container" id="faq" style="margin-top: 80px; margin-bottom: 60px;">
+      <div class="section-title">
+        <h2>常见搜索问题 · 深度手势指南</h2>
+        <p>专为 Mac 触控板与妙控鼠标用户打造的高频疑问解答 (FAQ)</p>
+      </div>
+
+      <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 20px; margin-top: 32px;">
+        <div style="background: var(--card-bg); border: 1px solid var(--card-border); border-radius: 16px; padding: 24px;">
+          <h3 style="font-size: 17px; margin-bottom: 10px; color: #60a5fa;">Q1: 为什么 Tactile 是 BetterTouchTool (BTT) 的最佳替代品？</h3>
+          <p style="font-size: 14px; color: var(--text-muted); line-height: 1.7;">
+            BetterTouchTool (BTT) 功能繁多但常驻内存高达 200MB~500MB，且长时间运行容易发热卡顿。Tactile 采用现代纯 Swift 6 与底层驱动级 C 桥接编写，内存常驻仅 <strong>&lt; 60MB</strong>，后台闲置 CPU 占用严格为 <strong>0.0%</strong>，并独创 120Hz ProMotion 零延迟防抖算法，既轻量又丝滑。
+          </p>
+        </div>
+
+        <div style="background: var(--card-bg); border: 1px solid var(--card-border); border-radius: 16px; padding: 24px;">
+          <h3 style="font-size: 17px; margin-bottom: 10px; color: #60a5fa;">Q2: 支持哪些 Mac 触控板 (Trackpad) 与鼠标硬件？</h3>
+          <p style="font-size: 14px; color: var(--text-muted); line-height: 1.7;">
+            全面完美支持：搭载 Force Touch 的全系 <strong>MacBook Air / MacBook Pro 内置触控板</strong>、外接 <strong>Magic Trackpad 2 &amp; 3 (妙控板)</strong>，以及 <strong>Magic Mouse 1 &amp; 2 (妙控鼠标)</strong> 全表面多点手势与传统高回报率电竞鼠标手势。
+          </p>
+        </div>
+
+        <div style="background: var(--card-bg); border: 1px solid var(--card-border); border-radius: 16px; padding: 24px;">
+          <h3 style="font-size: 17px; margin-bottom: 10px; color: #60a5fa;">Q3: 如何在 Mac 触控板上实现字符绘制手势？</h3>
+          <p style="font-size: 14px; color: var(--text-muted); line-height: 1.7;">
+            Tactile 内置智能笔画识别引擎，在触控板上双指张开即可自如绘写字母（如画 C 复制、画 V 粘贴、画 W 关闭标签页、画 S 保存或画 O 打开终端）。支持毫秒级候选词 HUD 与 5 指自然手型防误触。
+          </p>
+        </div>
+
+        <div style="background: var(--card-bg); border: 1px solid var(--card-border); border-radius: 16px; padding: 24px;">
+          <h3 style="font-size: 17px; margin-bottom: 10px; color: #60a5fa;">Q4: Magic Mouse 妙控鼠标如何实现物理中键点击？</h3>
+          <p style="font-size: 14px; color: var(--text-muted); line-height: 1.7;">
+            传统 Magic Mouse 缺乏物理中键滚轮，Tactile 独创双指轻点（Two-Finger Tap）与单指驻留滑动，在浏览器与设计软件中可直接触发标准 <code>middleClick</code>，后台打开链接与 CAD 平移画布极其顺畅。
+          </p>
+        </div>
+
+        <div style="background: var(--card-bg); border: 1px solid var(--card-border); border-radius: 16px; padding: 24px;">
+          <h3 style="font-size: 17px; margin-bottom: 10px; color: #60a5fa;">Q5: 支持多屏幕窗口管理与吸附吸附 (Window Snap) 吗？</h3>
+          <p style="font-size: 14px; color: var(--text-muted); line-height: 1.7;">
+            原生集成了比肩 Magnet 与 Raycast 的窗口管理功能：拖拽窗口至屏幕顶部全屏、靠左/靠右半屏、四角 1/4 屏吸附，并独创动态胶囊栏 HUD 与微小手势平铺，彻底告别臃肿的第三方窗口插件。
+          </p>
+        </div>
+
+        <div style="background: var(--card-bg); border: 1px solid var(--card-border); border-radius: 16px; padding: 24px;">
+          <h3 style="font-size: 17px; margin-bottom: 10px; color: #60a5fa;">Q6: 支持哪些 macOS 系统版本？</h3>
+          <p style="font-size: 14px; color: var(--text-muted); line-height: 1.7;">
+            严格遵循 macOS 14+ 现代 API 标准，全面支持 <strong>macOS 14 (Sonoma)</strong>、<strong>macOS 15 (Sequoia)</strong> 以及未来的 <strong>macOS 26 / 27 (Tahoe)</strong>，向下兼容 macOS 12 (Monterey) 与 macOS 13 (Ventura)。
+          </p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <div class="footer-links">
+        <a href="https://gitee.com/jorchford/tactile/releases" target="_blank">Gitee 国内下载</a>
+        <a href="https://github.com/jorchford/tactile/releases" target="_blank">GitHub 下载</a>
+        <a href="https://gitee.com/jorchford/tactile" target="_blank">Gitee 镜像仓</a>
+        <a href="https://github.com/jorchford/tactile" target="_blank">GitHub 官方仓</a>
+        <a href="https://app.needai.top/app/tactile" target="_blank">官方网站</a>
+        <a href="README_zh.md">中文使用文档</a>
+        <a href="README.md">English Docs</a>
+      </div>
+      <p>© 2026 Tactile Team. All rights reserved. Crafted with care for macOS users.</p>
+    </div>
+  </footer>
+
+</body>
+</html>

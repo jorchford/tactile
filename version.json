@@ -1,0 +1,29 @@
+{
+  "version": "1.0.1",
+  "build": 23,
+  "title": "Tactile 1.0.1",
+  "releaseDate": "2026-12-27",
+  "minOSVersion": "14.0",
+  "notes": {
+    "zh": "Tactile 1.0.1 重点更新：\n• 设置窗口标题栏与菜单栏下拉菜单新增 60fps 平滑滚动消息通知条，支持悬停暂停、点击查看详情与后台静默拉取\n• 左侧「更多应用」页顶部新增完整消息通知列表与未读徽章，支持手动刷新、单条或一键恢复「不再提醒」消息\n• 左下角退出按钮文案统一精简为「完全退出」（全 8 种语言同步更新）",
+    "en": "Tactile 1.0.1 Highlights:\n• Added smooth 60fps scrolling announcement ticker to both the Settings window titlebar and Menu Bar dropdown, with hover-to-pause, click-for-details, and background sync\n• Added a dedicated Messages & Notices list with active badge in the More Apps tab, supporting manual refresh and per-item or bulk restore of muted notices\n• Streamlined the sidebar quit label to 'Quit Completely' across all 8 supported languages"
+  },
+  "downloads": {
+    "gitee": {
+      "name": "Gitee 码云极速镜像 (国内用户)",
+      "universal": "https://gitee.com/jorchford/tactile/raw/master/downloads/Tactile-Universal.zip",
+      "arm64": "https://gitee.com/jorchford/tactile/raw/master/downloads/Tactile-AppleSilicon.zip",
+      "intel": "https://gitee.com/jorchford/tactile/raw/master/downloads/Tactile-Intel.zip",
+      "releasesUrl": "https://gitee.com/jorchford/tactile/releases",
+      "repoUrl": "https://gitee.com/jorchford/tactile"
+    },
+    "github": {
+      "name": "GitHub 官方分发 (海外用户)",
+      "universal": "https://github.com/jorchford/tactile/raw/master/downloads/Tactile-Universal.zip",
+      "arm64": "https://github.com/jorchford/tactile/raw/master/downloads/Tactile-AppleSilicon.zip",
+      "intel": "https://github.com/jorchford/tactile/raw/master/downloads/Tactile-Intel.zip",
+      "releasesUrl": "https://github.com/jorchford/tactile/releases",
+      "repoUrl": "https://github.com/jorchford/tactile"
+    }
+  }
+}
