@@ -1,12 +1,12 @@
 {
-  "version": "1.0.1",
-  "build": 23,
-  "title": "Tactile 1.0.1",
-  "releaseDate": "2026-12-27",
+  "version": "1.0.2",
+  "build": 24,
+  "title": "Tactile 1.0.2",
+  "releaseDate": "2026-12-30",
   "minOSVersion": "14.0",
   "notes": {
-    "zh": "Tactile 1.0.1 重点更新：\n• 设置窗口标题栏与菜单栏下拉菜单新增 60fps 平滑滚动消息通知条，支持悬停暂停、点击查看详情与后台静默拉取\n• 左侧「更多应用」页顶部新增完整消息通知列表与未读徽章，支持手动刷新、单条或一键恢复「不再提醒」消息\n• 左下角退出按钮文案统一精简为「完全退出」（全 8 种语言同步更新）",
-    "en": "Tactile 1.0.1 Highlights:\n• Added smooth 60fps scrolling announcement ticker to both the Settings window titlebar and Menu Bar dropdown, with hover-to-pause, click-for-details, and background sync\n• Added a dedicated Messages & Notices list with active badge in the More Apps tab, supporting manual refresh and per-item or bulk restore of muted notices\n• Streamlined the sidebar quit label to 'Quit Completely' across all 8 supported languages"
+    "zh": "Tactile 1.0.2 重点更新：\n• 环形极速菜单全面重塑（参考 Kando 径向设计）：独立悬浮多彩卫星节点、全扇区极坐标指向与单击触发、中心旋转指针与发光连线、Dock 波浪放大及零阴影裁切画布\n• 5 项系统扩展插件全部脱离主程序运行至内置独立子进程（--plugin-host），实现内存与崩溃隔离、按需启停与零重复权限弹窗；彻底修复菜单栏图标折叠偶发失效问题\n• 剪贴板历史窗口升级为 Liquid Glass Spotlight 视觉（全宽搜索筛选顶栏、分类彩色徽标、行内图片缩略图与键帽指引）；顶部菜单栏图标改为「单击弹菜单 · 双击开设置」",
+    "en": "Tactile 1.0.2 Highlights:\n• Redesigned the Radial Quick Menu inspired by Kando: floating color-coded satellite orbs, polar-angle whole-sector targeting & click execution, rotating hub pointer with glowing beam, angular wave magnification, and zero-clipping shadow canvas\n• Isolated all 5 System Extension plugins into a dedicated bundled child process (--plugin-host) for memory/crash isolation, on-demand sleep, and zero duplicate permission prompts; fixed intermittent Menu Bar Hider collapse failures\n• Beautified the Clipboard History panel with a Liquid Glass Spotlight layout (full-width search & filter bar, inline image thumbnails, and keycap legend); updated the menu bar icon to single-click for menu and double-click for Settings"
   },
   "downloads": {
     "gitee": {

@@ -268,11 +268,11 @@ Precompiled and verified binaries are available across multiple channels includi
 ## 📋 Release Notes
 
 <!-- RELEASE_NOTES_START -->
-### v1.0.1 (Build 23 · 2026-12-27)
+### v1.0.2 (Build 24 · 2026-12-30)
 
-- Added smooth 60fps scrolling announcement ticker to both the Settings window titlebar and Menu Bar dropdown, with hover-to-pause, click-for-details, and background sync
-- Added a dedicated Messages & Notices list with active badge in the More Apps tab, supporting manual refresh and per-item or bulk restore of muted notices
-- Streamlined the sidebar quit label to 'Quit Completely' across all 8 supported languages
+- Redesigned the Radial Quick Menu inspired by Kando: floating color-coded satellite orbs, polar-angle whole-sector targeting & click execution, rotating hub pointer with glowing beam, angular wave magnification, and zero-clipping shadow canvas
+- Isolated all 5 System Extension plugins into a dedicated bundled child process (--plugin-host) for memory/crash isolation, on-demand sleep, and zero duplicate permission prompts; fixed intermittent Menu Bar Hider collapse failures
+- Beautified the Clipboard History panel with a Liquid Glass Spotlight layout (full-width search & filter bar, inline image thumbnails, and keycap legend); updated the menu bar icon to single-click for menu and double-click for Settings
 
 ### v0.95 (Build 16 · 2026-12-15)
 
