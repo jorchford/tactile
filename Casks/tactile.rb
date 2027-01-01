@@ -4,9 +4,9 @@
 cask "tactile" do
   arch arm: "AppleSilicon", intel: "Intel"
 
-  version "1.0.3"
-  sha256 arm:   "adb1fd1e74fbbb41c05a081a332cec3b4ae287196bcdb59437ceb989669e6248",
-         intel: "00ece82ddfd06c58a0d36aaacfe1088d0925930ec328675605a83d289a10ca80"
+  version "1.1.0"
+  sha256 arm:   "a2e94f6190ebbdd035d86842d099ca8435592e66a221c754f33a18e9ae5583ea",
+         intel: "b77ae4b57cc39f8f489e982e9a9937eb8e830528cffb3198eba80dba332c136a"
 
   url "https://github.com/jorchford/tactile/releases/download/v#{version}/Tactile-#{arch}.zip"
   name "Tactile"

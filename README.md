@@ -268,10 +268,68 @@ Precompiled and verified binaries are available across multiple channels includi
 ## 📋 Release Notes
 
 <!-- RELEASE_NOTES_START -->
+### v1.1.0 (Build 26 · 2027-01-01)
+
+- All-in-One Screenshot, Annotation & Recording Studio: freeze-frame Retina capture with window hover snap, pixel loupe color picker, and 8-handle resizable selection; added Focused Window, Current Display, Select-Then-Countdown Delayed Capture, and Auto-Stitching Scrolling Long Screenshot
+- 10 Annotation Tools & Standalone Image Editor: Rectangle, Ellipse, Line, Arrow, Pen, Highlighter, Step Numbers ①②③, Mosaic, true Gaussian Blur, Text, Undo/Redo, plus editing local files, clipboard images, or pinned stickers directly
+- Enhanced Pins, Offline Vision OCR/QR & Image Workbench: pin clipboard images or styled text notes, adjust pin opacity (⌥+Scroll), restore recently closed pins; instant offline Apple Vision OCR (0.4s, Markdown tables & QR links) with optional web/AI translation; multi-image Stitcher, Grid Splitter & Fullscreen Screen-Drawing Canvas
+- Native Screen Recording & Animated Export: ScreenCaptureKit H.264 MP4 recording with optional System Audio & Microphone, plus low-memory disk-buffered GIF & APNG animation export with floating control pill
+- 4-Edge & Independent Corner Palm Rejection + Debug Interception Fix: independent millimeter sliders for Left/Right, Top, Bottom, Bottom-Left & Bottom-Right exclusion zones with true-proportion multi-device live preview; fixed Debug Mode 'Intercept Real System Actions' toggle to apply immediately
+- App Groups, Scene Auto-Fork & Directional Edge Volume: bind gestures to custom App Groups (Browsers/Dev/Comm auto-detection), auto-fork built-in scenes on edit, and support split Left/Right Edge Scroll Up/Down with continuous volume control
+- Architecture, Memory & Reliability Hardening: pure AppKit --plugin-host cuts idle footprint to ~15 MB, fixed Menu Bar Hider toggle, single-instance flock lock, Dock left-click reopen when menu bar icon is hidden, Dock right-click Quit, sidebar Run in Background button, and version display in the menu bar header
+
 ### v1.0.3 (Build 25 · 2027-01-01)
 
 - Added free quick action 'Toggle Maximize / Restore Window': automatically maximizes normal windows while saving their frame, and restores maximized or native full-screen windows back to their original size (available in Action Picker & Floating Menu slots)
 - Changed gesture animation preview popovers in Character & Custom Symbol lists to open only on click instead of on hover, keeping hover highlight clean and unobstructed
+
+### v1.0.2 (Build 24 · 2026-12-30)
+
+- Redesigned the Radial Quick Menu inspired by Kando: floating color-coded satellite orbs, polar-angle whole-sector targeting & click execution, rotating hub pointer with glowing beam, angular wave magnification, and zero-clipping shadow canvas
+- Isolated all 5 System Extension plugins into a dedicated bundled child process (--plugin-host) for memory/crash isolation, on-demand sleep, and zero duplicate permission prompts; fixed intermittent Menu Bar Hider collapse failures
+- Beautified the Clipboard History panel with a Liquid Glass Spotlight layout (full-width search & filter bar, inline image thumbnails, and keycap legend); updated the menu bar icon to single-click for menu and double-click for Settings
+
+### v1.0.1 (Build 23 · 2026-12-27)
+
+- Added smooth 60fps scrolling announcement ticker to both the Settings window titlebar and Menu Bar dropdown, with hover-to-pause, click-for-details, and background sync
+- Added a dedicated Messages & Notices list with active badge in the More Apps tab, supporting manual refresh and per-item or bulk restore of muted notices
+- Streamlined the sidebar quit label to 'Quit Completely' across all 8 supported languages
+
+### v1.0 (Build 22 · 2026-12-27)
+
+- Major upgrade for all 5 System Extension plugins: trigger/preview freely with Pro gating on inner actions, plus direct in-card gesture pickers and recommended presets (basic tiling & window cycling stay free)
+- Plugin polish: Clipboard adds arrow/Enter navigation, pinning, and char/dimension badges; Screenshot adds ⌘Z undo & localized menus; fixed Floating Menu screenshot slot and edge text-selection false snap
+- Added in-settings announcement banner (detail modal + permanent 'Don't Remind'), Visual Settings sound prompt toggle, and Afdian (¥35) default recommendation in Chinese UI
+
+### v0.99.1 (Build 21 · 2026-12-24)
+
+- Synced in-app Creem USD pricing display to $29.99 (regular $59.99, 50% off) to match live checkout pricing
+- Kept Afdian CN pricing at ¥35 (regular ¥68) and updated pricing labels across all 8 languages and the sidebar
+### v0.99 (Build 20 · 2026-12-23)
+
+- Added Creem Global Checkout as the primary purchase option ($4.99 one-time, Card / Apple Pay / Alipay) while keeping Afdian (¥35) available
+- Automatically binds your Mac Machine ID and Order ID during checkout, with background payment polling and instant auto-activation
+- Improved desktop activation requests with unified app identifier and client metadata
+
+### v0.98 (Build 19 · 2026-12-19)
+
+- Fixed pointer jumping to the screen bottom when closing tabs with anchor finger + two-finger swipe down
+- Closing Settings now fully frees UI memory (0 leaks), with optional silent lightweight relaunch (~21 MB resident; toggle in General)
+- Fixed Settings window wrongly opening on background launch
+
+### v0.97 (Build 18 · 2026-12-17)
+
+- Major Sensitivity Boost for One-Fix Tap & Two-Fix Middle Double-Tap: widened curved-finger pad-roll tolerance to 7.8 mm, eliminated false pinch-zoom latching and silent 1.48 mm slide-stealing, added chord vector projection & retroactive 3->2 Tap #1 recovery for angled hands and rapid cursor-stop-to-tap sequences
+- Unified Plain ms / mm Parameters: synchronized sliders across Trackpad, Character Drawing, and Debug & Calibration tabs, fixed startup profile overwrite bug, removed redundant sliders, and added a clear 3-zone visual guide (< 38 mm Scroll | 38–66 mm Two-Finger Draw | > 66 mm Anti-Mistouch)
+- Two-Finger Scroll Isolation & Reliability: strengthened parallel-scroll cosine separation, sleep/wake self-healing, and zero-flood 120Hz hot-path guarantees
+- 8-Language Parity & Apple Notarization: updated all 8 language packs; 123 120Hz gesture simulation tests and full Xcode unit tests pass; Universal 2, Apple Silicon, and Intel packages are Developer ID signed, notarized, and stapled
+
+### v0.96 (Build 17 · 2026-12-16)
+
+- New 6-Step Interactive Onboarding Wizard: opens with live System Permissions verification followed by 2. Device Selection → 3. Trackpad Gesture Animations → 4. Trackpad & Mouse Character Drawing → 5. 5-Finger Calibration → 6. Preset Scene Selection, defaulting to the zero-false-trigger 6-gesture Minimalist preset
+- Dedicated Visual Settings with Pinned Live Preview: real-time Dark/Light desktop preview; HUD Action Toast defaults to clean fully transparent styling with independent font & keycap sizing, border toggles, and decoupled background modes, custom colors, and opacity sliders for HUD vs Trackpad Canvas & Candidate Bubbles
+- Preferences & Pro Gating Polish: full-row hover highlight and enlarged animated popover for Character Gestures; 4 hardware telemetry cards elevated under Multitouch Engine in Debug & Calibration; permission banner shown only when unauthorized; full 120Hz + UI Pro gating for Magic Mouse; default-off diagnostics logging and reliable Mouse Enhancement persistence; refined sidebar naming (Mouse Boost, Debug & Calibration, NeedAI Apps)
+- 8-Language Parity & Apple Notarization: all 8 language packs synchronized; 120 Xcode unit tests and 109 120Hz gesture simulation tests pass with zero failures; Universal 2, Apple Silicon, and Intel builds are Developer ID signed, notarized, and stapled
 
 ### v0.95 (Build 16 · 2026-12-15)
 
@@ -286,7 +344,6 @@ Precompiled and verified binaries are available across multiple channels includi
 - Three-Finger Title Bar Drag & Anti-Conflict Coordination: new Trackpad toggle synced with macOS Accessibility → Pointer Control → Three-Finger Drag that automatically yields conflicting 3-finger tap, click, and swipe gestures
 - Dedicated More Apps Sidebar Tab & 13-App Ecosystem in 8 Languages: added NovaCast, AeroLog, StageScore, SkyFrame, and Nova Music with full 8-language localization parity
 - Full Verification & Apple Notarization: all 116 Xcode unit tests pass with zero warnings; Apple Silicon, Intel, and Universal 2 packages are Developer ID signed, Apple-notarized, and stapled
-
 ### v0.93 (Build 14 · 2026-12-12)
 
 - Full 8-Language Localization Expansion: added complete native translations for Japanese (日本語), Korean (한국어), Traditional Chinese (繁體中文), German (Deutsch), French (Français), and Spanish (Español) alongside Simplified Chinese and English across all 1,265 UI, gesture, menu bar, and HUD strings
@@ -307,12 +364,24 @@ Precompiled and verified binaries are available across multiple channels includi
 - Redesigned Two-Pane Categorized & Searchable Action Picker: instant fuzzy search across English/Chinese names and shortcut badges (e.g. cmd+t / ⌘T), Popular quick picks, 8 category tabs, and Enter-to-select
 - Enhanced Per-App Profile Banner: unified target app selector banner with explicit per-app override badges and one-click reset-to-global across Trackpad, Character, and Magic Mouse tabs
 - macOS 14–27 Popover & SF Symbol Hardening: replaced animated NSPopover presentation with a conflict-free anchored floating NSPanel to eliminate macOS 26/27 CA commit / CGS entanglement warnings, fixed missing and post-macOS-14 SF Symbols, and verified all 112 Xcode unit tests pass with zero warnings
+### v0.90 (Build 11 · 2026-12-09)
+
+- New Built-in Characters X & P: expands free built-in character gestures with single-stroke X (multi-style self-intersection topology verification, mapped to Cut ⌘X by default) and P (Play/Pause by default) with live animated stroke guides
+- Custom Drawn Symbol Recognition (Pro Exclusive): record 1–3 stroke samples for any custom unistroke symbol (e.g. ★ Star, △ Triangle, ⚡ Lightning, ♡ Heart) with live confidence testing and automatic recognition across trackpads and mouse gestures
+- Direct macOS Shortcuts Integration in Custom Sequences (Pro Exclusive): Custom Key Sequences can now discover, select, and trigger macOS Shortcuts directly without binding any keyboard hotkey, standalone or chained with keystrokes
+- Full Test Verification: all 109 120Hz physics gesture simulation tests and 109 Xcode unit tests pass with zero warnings under Swift 6 strict concurrency
+
 ### v0.80 (Build 10 · 2026-12-06)
 
 - Per-Device Physical Trackpad Size Adaptation: dynamically queries real sensor dimensions (mm) via MultitouchSupport / IOKit so all gesture geometry (swipes, pinch, two-finger character drawing, palm rejection, and hand calibration) adapts seamlessly across every MacBook size, Magic Trackpad 1/2/3, and concurrent multi-trackpad setups
 - Millimeter-Accurate Diagnostics UI: live debug canvas displays active trackpad type and physical dimensions (e.g., Built-in 157.8 × 97.8 mm), with finger spacing and slide sensitivity reported in millimeters
 - Full Test Coverage: all 101 120Hz physics gesture simulation tests and 100 Xcode unit tests pass with zero warnings under Swift 6 strict concurrency
 - Signed Distribution: Universal 2, Apple Silicon (arm64), and Intel (x86_64) standalone packages signed with Developer ID
+### v0.60 (Build 7 · 2026-11-26)
+
+- **Core Engine Concurrency & Stability Hardening**: Migrated locks to `OSAllocatedUnfairLock` for Swift 6 strict safety, fixing 13 core issues including stop deadlock, sleep/wake timestamp rollback, multi-trackpad palm isolation, and cross-thread data races.
+- **Menu Bar & Clipboard History Submenu**: Added quick enhancement toggles, 12-item Clipboard History with thumbnail previews and direct paste, plus shortcut-synced Floating Menu and Screenshot launchers.
+- **Character Drawing & One-Fix Tap Ergonomics**: Prevented premature stroke cancellation from pinch-zoom false positives and improved curved-finger & bottom-edge thumb tap sensitivity.
 <!-- RELEASE_NOTES_END -->
 
 ---
