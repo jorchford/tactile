@@ -1,12 +1,12 @@
 {
-  "version": "1.0.2",
-  "build": 24,
-  "title": "Tactile 1.0.2",
-  "releaseDate": "2026-12-30",
+  "version": "1.0.3",
+  "build": 25,
+  "title": "Tactile 1.0.3",
+  "releaseDate": "2027-01-01",
   "minOSVersion": "14.0",
   "notes": {
-    "zh": "Tactile 1.0.2 重点更新：\n• 环形极速菜单全面重塑（参考 Kando 径向设计）：独立悬浮多彩卫星节点、全扇区极坐标指向与单击触发、中心旋转指针与发光连线、Dock 波浪放大及零阴影裁切画布\n• 5 项系统扩展插件全部脱离主程序运行至内置独立子进程（--plugin-host），实现内存与崩溃隔离、按需启停与零重复权限弹窗；彻底修复菜单栏图标折叠偶发失效问题\n• 剪贴板历史窗口升级为 Liquid Glass Spotlight 视觉（全宽搜索筛选顶栏、分类彩色徽标、行内图片缩略图与键帽指引）；顶部菜单栏图标改为「单击弹菜单 · 双击开设置」",
-    "en": "Tactile 1.0.2 Highlights:\n• Redesigned the Radial Quick Menu inspired by Kando: floating color-coded satellite orbs, polar-angle whole-sector targeting & click execution, rotating hub pointer with glowing beam, angular wave magnification, and zero-clipping shadow canvas\n• Isolated all 5 System Extension plugins into a dedicated bundled child process (--plugin-host) for memory/crash isolation, on-demand sleep, and zero duplicate permission prompts; fixed intermittent Menu Bar Hider collapse failures\n• Beautified the Clipboard History panel with a Liquid Glass Spotlight layout (full-width search & filter bar, inline image thumbnails, and keycap legend); updated the menu bar icon to single-click for menu and double-click for Settings"
+    "zh": "Tactile 1.0.3 重点更新：\n• 新增快捷动作「最大化 / 还原窗口（自动切换）」（免费可用）：普通窗口自动记录位置尺寸并最大化，已最大化或全屏窗口自动还原为原窗口大小，同步接入动作选择器与浮动菜单槽位\n• 字符绘制与自定义符号列表的手势动画提示改为「仅点击显示」，鼠标悬停仅高亮行项，不再自动弹窗遮挡下方配置",
+    "en": "Tactile 1.0.3 Highlights:\n• Added free quick action 'Toggle Maximize / Restore Window': automatically maximizes normal windows while saving their frame, and restores maximized or native full-screen windows back to their original size (available in Action Picker & Floating Menu slots)\n• Changed gesture animation preview popovers in Character & Custom Symbol lists to open only on click instead of on hover, keeping hover highlight clean and unobstructed"
   },
   "downloads": {
     "gitee": {

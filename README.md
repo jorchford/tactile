@@ -268,11 +268,10 @@ Precompiled and verified binaries are available across multiple channels includi
 ## 📋 Release Notes
 
 <!-- RELEASE_NOTES_START -->
-### v1.0.2 (Build 24 · 2026-12-30)
+### v1.0.3 (Build 25 · 2027-01-01)
 
-- Redesigned the Radial Quick Menu inspired by Kando: floating color-coded satellite orbs, polar-angle whole-sector targeting & click execution, rotating hub pointer with glowing beam, angular wave magnification, and zero-clipping shadow canvas
-- Isolated all 5 System Extension plugins into a dedicated bundled child process (--plugin-host) for memory/crash isolation, on-demand sleep, and zero duplicate permission prompts; fixed intermittent Menu Bar Hider collapse failures
-- Beautified the Clipboard History panel with a Liquid Glass Spotlight layout (full-width search & filter bar, inline image thumbnails, and keycap legend); updated the menu bar icon to single-click for menu and double-click for Settings
+- Added free quick action 'Toggle Maximize / Restore Window': automatically maximizes normal windows while saving their frame, and restores maximized or native full-screen windows back to their original size (available in Action Picker & Floating Menu slots)
+- Changed gesture animation preview popovers in Character & Custom Symbol lists to open only on click instead of on hover, keeping hover highlight clean and unobstructed
 
 ### v0.95 (Build 16 · 2026-12-15)
 
